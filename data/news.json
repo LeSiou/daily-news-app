@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-27",
-  "formattedDate": "Vendredi 27 Novembre 2026",
-  "summary": "Le bulletin international en anglais du Vendredi 27 Novembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-11-28",
+  "formattedDate": "Samedi 28 Novembre 2026",
+  "summary": "Le bulletin international en anglais du Samedi 28 Novembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
     "Économie : Faisal Islam : Pourquoi les nouveaux tarifs douaniers de Trump constituent moins une menace",
-    "Politique : Zelensky critique \"l'étrange\" amitié Trump-Poutine dans une interview à la BBC",
-    "Tech & IA : Nvidia suspend ses expéditions de puces vers l'Asie du Sud-Est"
+    "Politique : La proposition de l'Argentine d'arrêter les forages pétroliers aux Malouines rejetée",
+    "Tech & IA : Le PDG de Sakana AI affirme que ses modèles locaux ne se limitent pas à la sécurité nationale du Japon."
   ],
   "categories": [
     {
@@ -26,7 +26,7 @@
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-11-27"
+          "id": "eco-1-2026-11-28"
         },
         {
           "isInternational": true,
@@ -40,7 +40,7 @@
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-11-27"
+          "id": "eco-2-2026-11-28"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-          "titleFr": "Zelensky critique \"l'étrange\" amitié Trump-Poutine dans une interview à la BBC",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "titleFr": "La proposition de l'Argentine d'arrêter les forages pétroliers aux Malouines rejetée",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-          "summaryFr": "Le président ukrainien exprime sa frustration à l'égard des États-Unis et affirme que ceux-ci ne poussent pas assez fort la Russie dans les pourparlers de paix pour mettre fin à la guerre.",
+          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+          "summaryFr": "Une coentreprise entre des sociétés britanniques et israéliennes est sur le point de commencer à explorer du pétrole et du gaz, mais l’Argentine a cherché à la bloquer dans le cadre de sa revendication de souveraineté.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-11-27"
+          "id": "pol-1-2026-11-28"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in",
-          "titleFr": "John Simpson : L’Ukraine est courbée mais toujours ininterrompue alors que le temps glacial s’installe",
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "titleFr": "Deux employés tués dans une frappe israélienne contre une clinique médicale à Gaza, selon MSF",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-          "summaryFr": "L’Ukraine s’installe dans un nouvel hiver dévastateur alors que les questions persistent : comment tout cela va-t-il se terminer ?",
+          "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+          "summaryFr": "L'armée israélienne affirme avoir ciblé des \"terroristes du Hamas\" lors de cette frappe qui a été condamnée par l'Organisation mondiale de la santé.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-11-27"
+          "id": "pol-2-2026-11-28"
         }
       ]
     },
@@ -89,6 +89,20 @@
         {
           "isInternational": true,
           "language": "en",
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "titleFr": "Le PDG de Sakana AI affirme que ses modèles locaux ne se limitent pas à la sécurité nationale du Japon.",
+          "source": "TechCrunch",
+          "time": "08h00",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "summaryFr": "Sakana AI vise à renforcer la compétitivité industrielle du Japon avec des modèles d’IA locaux.",
+          "impact": "Global market & political signal via TechCrunch",
+          "impactFr": "Signal international majeur via TechCrunch",
+          "badge": "Global Tech",
+          "id": "tech-1-2026-11-28"
+        },
+        {
+          "isInternational": true,
+          "language": "en",
           "title": "Nvidia hits pause on chip shipments to Southeast Asia",
           "titleFr": "Nvidia suspend ses expéditions de puces vers l'Asie du Sud-Est",
           "source": "TechCrunch",
@@ -98,21 +112,7 @@
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-11-27"
-        },
-        {
-          "isInternational": true,
-          "language": "en",
-          "title": "Is Alice Huang a spy or not?",
-          "titleFr": "Alice Huang est-elle une espionne ou non ?",
-          "source": "TechCrunch",
-          "time": "08h00",
-          "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-          "summaryFr": "L'affirmation centrale, encore non prouvée, du scandale Nvidia est qu'Alice Huang, l'ancienne dirigeante de Megaspeed avec qui le PDG de Nvidia, Jensen Huang a eu une liaison extraconjugale, est une espionne chinoise.",
-          "impact": "Global market & political signal via TechCrunch",
-          "impactFr": "Signal international majeur via TechCrunch",
-          "badge": "Global Tech",
-          "id": "tech-2-2026-11-27"
+          "id": "tech-2-2026-11-28"
         }
       ]
     },
@@ -125,16 +125,16 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Hundreds of thousands still without power after storms hit US on Thanksgiving",
-          "titleFr": "Des centaines de milliers de personnes toujours privées d'électricité après les tempêtes qui ont frappé les États-Unis à Thanksgiving",
+          "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+          "titleFr": "Des centaines de milliers de personnes toujours sans électricité un jour après les tempêtes de Thanksgiving aux États-Unis",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Pennsylvania and neighbouring states remain badly affected on Friday after both coasts were lashed with wind and rain.",
-          "summaryFr": "La Pennsylvanie et les États voisins restent gravement touchés vendredi après que les deux côtes ont été frappées par le vent et la pluie.",
+          "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
+          "summaryFr": "La Pennsylvanie et les États voisins sont restés gravement touchés vendredi après que les deux côtes aient été frappées par le vent et la pluie.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-11-27"
+          "id": "fd-1-2026-11-28"
         },
         {
           "isInternational": true,
@@ -148,7 +148,7 @@
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-11-27"
+          "id": "fd-2-2026-11-28"
         }
       ]
     }
