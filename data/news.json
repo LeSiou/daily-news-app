@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-28",
-  "formattedDate": "Samedi 28 Novembre 2026",
-  "summary": "Le bulletin international en anglais du Samedi 28 Novembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-11-29",
+  "formattedDate": "Dimanche 29 Novembre 2026",
+  "summary": "Le bulletin international en anglais du Dimanche 29 Novembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Faisal Islam : Pourquoi les nouveaux tarifs douaniers de Trump constituent moins une menace",
-    "Politique : La proposition de l'Argentine d'arrêter les forages pétroliers aux Malouines rejetée",
-    "Tech & IA : Le PDG de Sakana AI affirme que ses modèles locaux ne se limitent pas à la sécurité nationale du Japon."
+    "Économie : Un hiver rigoureux en Europe pourrait faire monter les prix de l'énergie \"encore plus haut\", prévient le patron de l'agence",
+    "Politique : Les rivaux du leadership israélien discutent de leurs divergences mais aucun autre pourparler n'est prévu, selon des rapports",
+    "Tech & IA : L'Iran aurait utilisé Starlink dans des opérations militaires contre les États-Unis."
   ],
   "categories": [
     {
@@ -14,6 +14,20 @@
       "icon": "trending-up",
       "color": "emerald",
       "items": [
+        {
+          "isInternational": true,
+          "language": "en",
+          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "titleFr": "Un hiver rigoureux en Europe pourrait faire monter les prix de l'énergie \"encore plus haut\", prévient le patron de l'agence",
+          "source": "BBC Business",
+          "time": "08h00",
+          "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+          "summaryFr": "Le Dr Fatih Birol, de l'Agence internationale de l'énergie, estime qu'il est « impossible » d'imaginer que le système énergétique revienne à ce qu'il était avant la guerre.",
+          "impact": "Global market & political signal via BBC Business",
+          "impactFr": "Signal international majeur via BBC Business",
+          "badge": "Économie",
+          "id": "eco-1-2026-11-29"
+        },
         {
           "isInternational": true,
           "language": "en",
@@ -26,21 +40,7 @@
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-11-28"
-        },
-        {
-          "isInternational": true,
-          "language": "en",
-          "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-          "titleFr": "D'un travail de 250 £ à une facture de 9 000 £ : à l'intérieur des réseaux de commerçants malhonnêtes qui escroquent les clients à grande échelle",
-          "source": "BBC Business",
-          "time": "08h00",
-          "summary": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
-          "summaryFr": "Les réseaux de plombiers et d’électriciens escroquent les gens à grande échelle, révèle la BBC.",
-          "impact": "Global market & political signal via BBC Business",
-          "impactFr": "Signal international majeur via BBC Business",
-          "badge": "Économie",
-          "id": "eco-2-2026-11-28"
+          "id": "eco-2-2026-11-29"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "titleFr": "La proposition de l'Argentine d'arrêter les forages pétroliers aux Malouines rejetée",
+          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+          "titleFr": "Les rivaux du leadership israélien discutent de leurs divergences mais aucun autre pourparler n'est prévu, selon des rapports",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-          "summaryFr": "Une coentreprise entre des sociétés britanniques et israéliennes est sur le point de commencer à explorer du pétrole et du gaz, mais l’Argentine a cherché à la bloquer dans le cadre de sa revendication de souveraineté.",
+          "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+          "summaryFr": "Le Premier ministre sortant Benjamin Netanyahu et le chef de l'opposition Gadi Eizenkot ont cherché à combler les « différences substantielles » entre eux.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-11-28"
+          "id": "pol-1-2026-11-29"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "titleFr": "Deux employés tués dans une frappe israélienne contre une clinique médicale à Gaza, selon MSF",
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "titleFr": "Les Espagnols votent aux élections générales avec le Premier ministre Sanchez dans une course serrée",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-          "summaryFr": "L'armée israélienne affirme avoir ciblé des \"terroristes du Hamas\" lors de cette frappe qui a été condamnée par l'Organisation mondiale de la santé.",
+          "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+          "summaryFr": "Le Premier ministre a convoqué des élections anticipées après que les députés ont rejeté les modifications prévues aux lois sur le logement du pays.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-11-28"
+          "id": "pol-2-2026-11-29"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-          "titleFr": "Le PDG de Sakana AI affirme que ses modèles locaux ne se limitent pas à la sécurité nationale du Japon.",
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "titleFr": "L'Iran aurait utilisé Starlink dans des opérations militaires contre les États-Unis.",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-          "summaryFr": "Sakana AI vise à renforcer la compétitivité industrielle du Japon avec des modèles d’IA locaux.",
+          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+          "summaryFr": "On dirait que le PDG de SpaceX, Elon Musk, n'était pas content lorsqu'il l'a découvert.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-11-28"
+          "id": "tech-1-2026-11-29"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-          "titleFr": "Nvidia suspend ses expéditions de puces vers l'Asie du Sud-Est",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "titleFr": "Anthropic nie que Claude soit « entraîné à saboter le travail »",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-          "summaryFr": "Nvidia a demandé à ses partenaires fabricants de suspendre les expéditions de serveurs vers la Malaisie, Singapour, la Thaïlande et l'Indonésie alors que les États-Unis renforcent leurs efforts pour empêcher les puces d'IA d'entrer en Chine.",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "summaryFr": "Anthropic tente de répondre aux accusations selon lesquelles Claude, le chatbot de l'entreprise, sabote certains types de travail.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-11-28"
+          "id": "tech-2-2026-11-29"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-          "titleFr": "Des centaines de milliers de personnes toujours sans électricité un jour après les tempêtes de Thanksgiving aux États-Unis",
+          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+          "titleFr": "Le défilé de Thanksgiving de Macy revient pour son 100e anniversaire après un report historique",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-          "summaryFr": "La Pennsylvanie et les États voisins sont restés gravement touchés vendredi après que les deux côtes aient été frappées par le vent et la pluie.",
+          "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+          "summaryFr": "Après avoir été retardé en raison de la météo, le défilé a traversé New York avec des ballons géants, des fanfares et des artistes célèbres.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-11-28"
+          "id": "fd-1-2026-11-29"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Marching bands scramble to cover NYC costs after parade rearranged",
-          "titleFr": "Les fanfares se démènent pour couvrir les frais de New York après la réorganisation du défilé",
+          "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+          "titleFr": "Los Angeles frappée par un séisme de magnitude 5,0 et de multiples répliques",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-          "summaryFr": "Le temps orageux à New York a incité les organisateurs à repousser de deux jours le défilé Macy's, laissant certains musiciens bloqués.",
+          "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+          "summaryFr": "Les fenêtres de l'aéroport international de Los Angeles (LAX) ont été brisées, tandis que certains magasins et résidents ont signalé des dommages.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-11-28"
+          "id": "fd-2-2026-11-29"
         }
       ]
     }
