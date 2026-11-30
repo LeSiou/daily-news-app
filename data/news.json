@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-29",
-  "formattedDate": "Dimanche 29 Novembre 2026",
-  "summary": "Le bulletin international en anglais du Dimanche 29 Novembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-11-30",
+  "formattedDate": "Lundi 30 Novembre 2026",
+  "summary": "Le bulletin international en anglais du Lundi 30 Novembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Un hiver rigoureux en Europe pourrait faire monter les prix de l'énergie \"encore plus haut\", prévient le patron de l'agence",
-    "Politique : Les rivaux du leadership israélien discutent de leurs divergences mais aucun autre pourparler n'est prévu, selon des rapports",
-    "Tech & IA : L'Iran aurait utilisé Starlink dans des opérations militaires contre les États-Unis."
+    "Économie : Dois-je régler ma facture d’énergie ? Quatre choses à considérer alors que les prix montent en flèche",
+    "Politique : La droite espagnole cherche une coalition alors que le Premier ministre démissionne de son poste de chef du parti suite à la défaite électorale",
+    "Tech & IA : Le Royaume-Uni affirme que la cyberattaque contre le service social était « activée par l’IA »"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-          "titleFr": "Un hiver rigoureux en Europe pourrait faire monter les prix de l'énergie \"encore plus haut\", prévient le patron de l'agence",
+          "title": "Should I fix my energy bill? Four things to consider as prices soar",
+          "titleFr": "Dois-je régler ma facture d’énergie ? Quatre choses à considérer alors que les prix montent en flèche",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-          "summaryFr": "Le Dr Fatih Birol, de l'Agence internationale de l'énergie, estime qu'il est « impossible » d'imaginer que le système énergétique revienne à ce qu'il était avant la guerre.",
+          "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+          "summaryFr": "Les factures d’énergie des ménages sont sur le point d’augmenter, mais il existe des moyens de limiter vos dépenses.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-11-29"
+          "id": "eco-1-2026-11-30"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-          "titleFr": "Faisal Islam : Pourquoi les nouveaux tarifs douaniers de Trump constituent moins une menace",
+          "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+          "titleFr": "La chancelière va conseiller aux ménages d'envisager de fixer les prix de l'énergie avant la hausse de janvier",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-          "summaryFr": "D’autres pays ont réorienté leurs échanges commerciaux en réponse à sa première salve tarifaire, mais ils regardent désormais au-delà du mandat de Trump.",
+          "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+          "summaryFr": "La rare intervention de John Healey précède une augmentation substantielle du prix plafond en janvier.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-11-29"
+          "id": "eco-2-2026-11-30"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-          "titleFr": "Les rivaux du leadership israélien discutent de leurs divergences mais aucun autre pourparler n'est prévu, selon des rapports",
+          "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+          "titleFr": "La droite espagnole cherche une coalition alors que le Premier ministre démissionne de son poste de chef du parti suite à la défaite électorale",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-          "summaryFr": "Le Premier ministre sortant Benjamin Netanyahu et le chef de l'opposition Gadi Eizenkot ont cherché à combler les « différences substantielles » entre eux.",
+          "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+          "summaryFr": "Le Parti populaire d'Alberto Núñez Feijóo peut obtenir une majorité en Espagne s'il travaille avec le parti anti-immigration Vox.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-11-29"
+          "id": "pol-1-2026-11-30"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Spaniards vote in general election with PM Sanchez in tight race",
-          "titleFr": "Les Espagnols votent aux élections générales avec le Premier ministre Sanchez dans une course serrée",
+          "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+          "titleFr": "La Cour rejette l'appel de Sarkozy dans l'affaire du financement de la campagne en Libye",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-          "summaryFr": "Le Premier ministre a convoqué des élections anticipées après que les députés ont rejeté les modifications prévues aux lois sur le logement du pays.",
+          "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+          "summaryFr": "L'ancien président français a été reconnu coupable d'avoir tenté d'obtenir de l'argent de la Libye pour une campagne électorale.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-11-29"
+          "id": "pol-2-2026-11-30"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Iran reportedly used Starlink in military operations against U.S.",
-          "titleFr": "L'Iran aurait utilisé Starlink dans des opérations militaires contre les États-Unis.",
+          "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+          "titleFr": "Le Royaume-Uni affirme que la cyberattaque contre le service social était « activée par l’IA »",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-          "summaryFr": "On dirait que le PDG de SpaceX, Elon Musk, n'était pas content lorsqu'il l'a découvert.",
+          "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+          "summaryFr": "Le Premier ministre britannique Andy Burnham a déclaré aux législateurs que le piratage visant le ministère britannique de la protection sociale était un « incident grave ».",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-11-29"
+          "id": "tech-1-2026-11-30"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "titleFr": "Anthropic nie que Claude soit « entraîné à saboter le travail »",
+          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "titleFr": "Une nouvelle découverte chimique basée sur l’IA ouvre la voie à la « science extraterrestre »",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-          "summaryFr": "Anthropic tente de répondre aux accusations selon lesquelles Claude, le chatbot de l'entreprise, sabote certains types de travail.",
+          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+          "summaryFr": "Google et Molecule.one ont utilisé l'IA pour découvrir une réaction chimique commercialement pertinente, démontrant le potentiel des laboratoires automatisés à tout bouleverser, de la découverte de médicaments à la science des matériaux.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-11-29"
+          "id": "tech-2-2026-11-30"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-          "titleFr": "Le défilé de Thanksgiving de Macy revient pour son 100e anniversaire après un report historique",
+          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+          "titleFr": "Plus de 100 répliques enregistrées après le séisme de Los Angeles",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-          "summaryFr": "Après avoir été retardé en raison de la météo, le défilé a traversé New York avec des ballons géants, des fanfares et des artistes célèbres.",
+          "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+          "summaryFr": "Les experts suggèrent que les tremblements de terre qui suivront les secousses de samedi pourraient durer une semaine ou deux, tout en s'affaiblissant avec le temps.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-11-29"
+          "id": "fd-1-2026-11-30"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-          "titleFr": "Los Angeles frappée par un séisme de magnitude 5,0 et de multiples répliques",
+          "title": "Flights delayed across US on one of busiest travel days of the year",
+          "titleFr": "Vols retardés à travers les États-Unis lors de l'une des journées de voyage les plus chargées de l'année",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
-          "summaryFr": "Les fenêtres de l'aéroport international de Los Angeles (LAX) ont été brisées, tandis que certains magasins et résidents ont signalé des dommages.",
+          "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+          "summaryFr": "Plus de 3 millions de personnes devraient transiter par les aéroports américains dimanche, le mauvais temps et le grand nombre de passagers ayant entraîné des retards de vols.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-11-29"
+          "id": "fd-2-2026-11-30"
         }
       ]
     }
