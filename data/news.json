@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-30",
-  "formattedDate": "Lundi 30 Novembre 2026",
-  "summary": "Le bulletin international en anglais du Lundi 30 Novembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-02",
+  "formattedDate": "Mercredi 2 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Mercredi 2 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Dois-je régler ma facture d’énergie ? Quatre choses à considérer alors que les prix montent en flèche",
-    "Politique : La droite espagnole cherche une coalition alors que le Premier ministre démissionne de son poste de chef du parti suite à la défaite électorale",
-    "Tech & IA : Le Royaume-Uni affirme que la cyberattaque contre le service social était « activée par l’IA »"
+    "Économie : Warren Buffett : « Le plus grand investisseur du monde » qui s'est engagé à donner sa fortune",
+    "Politique : Jensen Huang déclare au Congrès américain qu'il ne croit pas avoir donné des informations sensibles à un espion chinois présumé",
+    "Tech & IA : Le scandale Jensen Huang en cours : une chronologie"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Should I fix my energy bill? Four things to consider as prices soar",
-          "titleFr": "Dois-je régler ma facture d’énergie ? Quatre choses à considérer alors que les prix montent en flèche",
+          "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+          "titleFr": "Warren Buffett : « Le plus grand investisseur du monde » qui s'est engagé à donner sa fortune",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-          "summaryFr": "Les factures d’énergie des ménages sont sur le point d’augmenter, mais il existe des moyens de limiter vos dépenses.",
+          "summary": "The US philanthropist nicknamed the \"the Sage of Omaha\" urged fellow billionaires to donate half their wealth.",
+          "summaryFr": "Le philanthrope américain surnommé « le Sage d'Omaha » a exhorté ses collègues milliardaires à donner la moitié de leur richesse.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-11-30"
+          "id": "eco-1-2026-12-02"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-          "titleFr": "La chancelière va conseiller aux ménages d'envisager de fixer les prix de l'énergie avant la hausse de janvier",
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "titleFr": "Jensen Huang déclare au Congrès américain qu'il ne croit pas avoir donné des informations sensibles à un espion chinois présumé",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-          "summaryFr": "La rare intervention de John Healey précède une augmentation substantielle du prix plafond en janvier.",
+          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+          "summaryFr": "Le PDG de Nvidia est confronté aux questions des membres de deux comités du Congrès à Capitol Hill.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-11-30"
+          "id": "eco-2-2026-12-02"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-          "titleFr": "La droite espagnole cherche une coalition alors que le Premier ministre démissionne de son poste de chef du parti suite à la défaite électorale",
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "titleFr": "Jensen Huang déclare au Congrès américain qu'il ne croit pas avoir donné des informations sensibles à un espion chinois présumé",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-          "summaryFr": "Le Parti populaire d'Alberto Núñez Feijóo peut obtenir une majorité en Espagne s'il travaille avec le parti anti-immigration Vox.",
+          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+          "summaryFr": "Le PDG de Nvidia est confronté aux questions des membres de deux comités du Congrès à Capitol Hill.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-11-30"
+          "id": "pol-1-2026-12-02"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-          "titleFr": "La Cour rejette l'appel de Sarkozy dans l'affaire du financement de la campagne en Libye",
+          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+          "titleFr": "Des extrémistes israéliens ont incendié des églises en Cisjordanie alors que l'envoyé américain condamne les « actes dégoûtants »",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-          "summaryFr": "L'ancien président français a été reconnu coupable d'avoir tenté d'obtenir de l'argent de la Libye pour une campagne électorale.",
+          "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+          "summaryFr": "Deux églises sont endommagées, dont une gravement, et les assaillants ont laissé des graffitis disant \"guerre sainte\".",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-11-30"
+          "id": "pol-2-2026-12-02"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
-          "titleFr": "Le Royaume-Uni affirme que la cyberattaque contre le service social était « activée par l’IA »",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "titleFr": "Le scandale Jensen Huang en cours : une chronologie",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-          "summaryFr": "Le Premier ministre britannique Andy Burnham a déclaré aux législateurs que le piratage visant le ministère britannique de la protection sociale était un « incident grave ».",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+          "summaryFr": "Notre chronologie mise à jour de ce qui s'est passé depuis la démission et la réintégration du co-fondateur et PDG de Nvidia, Jensen Huang.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-11-30"
+          "id": "tech-1-2026-12-02"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-          "titleFr": "Une nouvelle découverte chimique basée sur l’IA ouvre la voie à la « science extraterrestre »",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "titleFr": "Vous pouvez désormais utiliser Claude en parlant à votre Apple Watch",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-          "summaryFr": "Google et Molecule.one ont utilisé l'IA pour découvrir une réaction chimique commercialement pertinente, démontrant le potentiel des laboratoires automatisés à tout bouleverser, de la découverte de médicaments à la science des matériaux.",
+          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+          "summaryFr": "Une nouvelle application Claude dédiée pour Apple Watch permet aux utilisateurs de se connecter à leur chatbot via de simples commandes verbales.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-11-30"
+          "id": "tech-2-2026-12-02"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-          "titleFr": "Plus de 100 répliques enregistrées après le séisme de Los Angeles",
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "titleFr": "Jensen Huang déclare au Congrès américain qu'il ne croit pas avoir donné des informations sensibles à un espion chinois présumé",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
-          "summaryFr": "Les experts suggèrent que les tremblements de terre qui suivront les secousses de samedi pourraient durer une semaine ou deux, tout en s'affaiblissant avec le temps.",
+          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+          "summaryFr": "Le PDG de Nvidia est confronté aux questions des membres de deux comités du Congrès à Capitol Hill.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-11-30"
+          "id": "fd-1-2026-12-02"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Flights delayed across US on one of busiest travel days of the year",
-          "titleFr": "Vols retardés à travers les États-Unis lors de l'une des journées de voyage les plus chargées de l'année",
+          "title": "Nvidia's Huang dodges crowds before facing questions from lawmakers",
+          "titleFr": "Huang de Nvidia évite la foule avant de répondre aux questions des législateurs",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
-          "summaryFr": "Plus de 3 millions de personnes devraient transiter par les aéroports américains dimanche, le mauvais temps et le grand nombre de passagers ayant entraîné des retards de vols.",
+          "summary": "The BBC's Tom Bateman was there when Nvidia's embattled CEO arrived to meet lawmakers to answer questions about his company's computer chips ending up in China.",
+          "summaryFr": "Tom Bateman de la BBC était présent lorsque le PDG de Nvidia, en difficulté, est arrivé pour rencontrer les législateurs afin de répondre à des questions sur les puces informatiques de son entreprise qui finiraient en Chine.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-11-30"
+          "id": "fd-2-2026-12-02"
         }
       ]
     }
