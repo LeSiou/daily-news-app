@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-02",
-  "formattedDate": "Mercredi 2 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Mercredi 2 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-03",
+  "formattedDate": "Jeudi 3 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Jeudi 3 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Warren Buffett : « Le plus grand investisseur du monde » qui s'est engagé à donner sa fortune",
-    "Politique : Jensen Huang déclare au Congrès américain qu'il ne croit pas avoir donné des informations sensibles à un espion chinois présumé",
-    "Tech & IA : Le scandale Jensen Huang en cours : une chronologie"
+    "Économie : Les prix de l'essence chutent de 16p en novembre, la plus forte baisse mensuelle jamais enregistrée",
+    "Politique : Rubio prévient que la guerre en Ukraine risque de s'étendre à d'autres pays",
+    "Tech & IA : Tiger Global en pourparlers pour soutenir l’indien BharatPe en cas de forte baisse de valorisation"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-          "titleFr": "Warren Buffett : « Le plus grand investisseur du monde » qui s'est engagé à donner sa fortune",
+          "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+          "titleFr": "Les prix de l'essence chutent de 16p en novembre, la plus forte baisse mensuelle jamais enregistrée",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The US philanthropist nicknamed the \"the Sage of Omaha\" urged fellow billionaires to donate half their wealth.",
-          "summaryFr": "Le philanthrope américain surnommé « le Sage d'Omaha » a exhorté ses collègues milliardaires à donner la moitié de leur richesse.",
+          "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+          "summaryFr": "Malgré cette réduction, les prix de l’essence et du diesel restent beaucoup plus élevés qu’avant le conflit américano-israélien avec l’Iran.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-02"
+          "id": "eco-1-2026-12-03"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "titleFr": "Jensen Huang déclare au Congrès américain qu'il ne croit pas avoir donné des informations sensibles à un espion chinois présumé",
+          "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+          "titleFr": "Les législateurs américains affirment que le principal avocat de Nvidia a contredit Huang alors que le patron de la technologie devait être entendu publiquement",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-          "summaryFr": "Le PDG de Nvidia est confronté aux questions des membres de deux comités du Congrès à Capitol Hill.",
+          "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+          "summaryFr": "Le patron de Nvidia devrait être de nouveau interrogé jeudi par les législateurs américains, cette fois lors d'une audience publique retransmise en direct.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-02"
+          "id": "eco-2-2026-12-03"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "titleFr": "Jensen Huang déclare au Congrès américain qu'il ne croit pas avoir donné des informations sensibles à un espion chinois présumé",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "titleFr": "Rubio prévient que la guerre en Ukraine risque de s'étendre à d'autres pays",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-          "summaryFr": "Le PDG de Nvidia est confronté aux questions des membres de deux comités du Congrès à Capitol Hill.",
+          "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+          "summaryFr": "Le secrétaire d'État américain s'exprimait lors d'un sommet de l'OTAN à Bruxelles, alors que les alliés craignent de plus en plus que des actions hostiles ne se propagent sur le territoire de l'OTAN.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-02"
+          "id": "pol-1-2026-12-03"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-          "titleFr": "Des extrémistes israéliens ont incendié des églises en Cisjordanie alors que l'envoyé américain condamne les « actes dégoûtants »",
+          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+          "titleFr": "L'ambassade d'Allemagne à Kiev endommagée et 25 personnes tuées dans des attaques russes en Ukraine, selon des responsables",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-          "summaryFr": "Deux églises sont endommagées, dont une gravement, et les assaillants ont laissé des graffitis disant \"guerre sainte\".",
+          "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+          "summaryFr": "Le président ukrainien Volodymyr Zelensky qualifie les frappes de drones de « terreur russe absolument délibérée, effrontée et ignoble ».",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-02"
+          "id": "pol-2-2026-12-03"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "The unfolding Jensen Huang scandal: a timeline",
-          "titleFr": "Le scandale Jensen Huang en cours : une chronologie",
+          "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+          "titleFr": "Tiger Global en pourparlers pour soutenir l’indien BharatPe en cas de forte baisse de valorisation",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-          "summaryFr": "Notre chronologie mise à jour de ce qui s'est passé depuis la démission et la réintégration du co-fondateur et PDG de Nvidia, Jensen Huang.",
+          "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+          "summaryFr": "BharatPe recherche environ 100 millions de dollars de nouveaux financements à différentes valorisations pour les investisseurs existants et nouveaux.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-02"
+          "id": "tech-1-2026-12-03"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "You can now use Claude by talking to your Apple Watch",
-          "titleFr": "Vous pouvez désormais utiliser Claude en parlant à votre Apple Watch",
+          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "titleFr": "OpenAI annule la coupure du curseur après un nouvel accord avec SpaceX",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-          "summaryFr": "Une nouvelle application Claude dédiée pour Apple Watch permet aux utilisateurs de se connecter à leur chatbot via de simples commandes verbales.",
+          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+          "summaryFr": "Malgré la longue et mouvementée histoire des dirigeants de ces deux sociétés, OpenAI a finalement décidé de ne pas abandonner Cursor.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-02"
+          "id": "tech-2-2026-12-03"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "titleFr": "Jensen Huang déclare au Congrès américain qu'il ne croit pas avoir donné des informations sensibles à un espion chinois présumé",
+          "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+          "titleFr": "Les législateurs américains affirment que le principal avocat de Nvidia a contredit Huang alors que le patron de la technologie devait être entendu publiquement",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-          "summaryFr": "Le PDG de Nvidia est confronté aux questions des membres de deux comités du Congrès à Capitol Hill.",
+          "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+          "summaryFr": "Le patron de Nvidia devrait être de nouveau interrogé jeudi par les législateurs américains, cette fois lors d'une audience publique retransmise en direct.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-02"
+          "id": "fd-1-2026-12-03"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Nvidia's Huang dodges crowds before facing questions from lawmakers",
-          "titleFr": "Huang de Nvidia évite la foule avant de répondre aux questions des législateurs",
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "titleFr": "La Cour suprême américaine est divisée sur l'interdiction des fusils d'assaut utilisés dans de nombreuses fusillades de masse",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The BBC's Tom Bateman was there when Nvidia's embattled CEO arrived to meet lawmakers to answer questions about his company's computer chips ending up in China.",
-          "summaryFr": "Tom Bateman de la BBC était présent lorsque le PDG de Nvidia, en difficulté, est arrivé pour rencontrer les législateurs afin de répondre à des questions sur les puces informatiques de son entreprise qui finiraient en Chine.",
+          "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+          "summaryFr": "Les neuf juges entendent des arguments sur la question de savoir si les interdictions sur les fusils comme les AR-15, qui ont été utilisés lors des récentes fusillades de masse, sont constitutionnelles.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-02"
+          "id": "fd-2-2026-12-03"
         }
       ]
     }
