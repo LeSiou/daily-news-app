@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-03",
-  "formattedDate": "Jeudi 3 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Jeudi 3 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-04",
+  "formattedDate": "Vendredi 4 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Vendredi 4 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Les prix de l'essence chutent de 16p en novembre, la plus forte baisse mensuelle jamais enregistrée",
-    "Politique : Rubio prévient que la guerre en Ukraine risque de s'étendre à d'autres pays",
-    "Tech & IA : Tiger Global en pourparlers pour soutenir l’indien BharatPe en cas de forte baisse de valorisation"
+    "Économie : Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
+    "Politique : Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
+    "Tech & IA : T. Rowe Price lève 880 millions de dollars pour les startups en phase avancée"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-          "titleFr": "Les prix de l'essence chutent de 16p en novembre, la plus forte baisse mensuelle jamais enregistrée",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "titleFr": "Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-          "summaryFr": "Malgré cette réduction, les prix de l’essence et du diesel restent beaucoup plus élevés qu’avant le conflit américano-israélien avec l’Iran.",
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+          "summaryFr": "Le patron de Nvidia a été confronté à d'intenses critiques de la part des législateurs américains concernant la contrebande de puces IA, sa liaison avec un espion chinois présumé et les problèmes de sécurité nationale.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-03"
+          "id": "eco-1-2026-12-04"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-          "titleFr": "Les législateurs américains affirment que le principal avocat de Nvidia a contredit Huang alors que le patron de la technologie devait être entendu publiquement",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "titleFr": "Les plus grosses révélations de la semaine de Jensen Huang à Washington",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-          "summaryFr": "Le patron de Nvidia devrait être de nouveau interrogé jeudi par les législateurs américains, cette fois lors d'une audience publique retransmise en direct.",
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+          "summaryFr": "Le patron de Nvidia a été interrogé pendant de nombreuses heures par les législateurs lors d'audiences publiques et privées.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-03"
+          "id": "eco-2-2026-12-04"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "titleFr": "Rubio prévient que la guerre en Ukraine risque de s'étendre à d'autres pays",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "titleFr": "Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-          "summaryFr": "Le secrétaire d'État américain s'exprimait lors d'un sommet de l'OTAN à Bruxelles, alors que les alliés craignent de plus en plus que des actions hostiles ne se propagent sur le territoire de l'OTAN.",
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+          "summaryFr": "Le patron de Nvidia a été confronté à d'intenses critiques de la part des législateurs américains concernant la contrebande de puces IA, sa liaison avec un espion chinois présumé et les problèmes de sécurité nationale.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-03"
+          "id": "pol-1-2026-12-04"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-          "titleFr": "L'ambassade d'Allemagne à Kiev endommagée et 25 personnes tuées dans des attaques russes en Ukraine, selon des responsables",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "titleFr": "L'ex-mari et la belle-famille de l'influenceuse hongkongaise Abby Choi reconnus coupables de son meurtre",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-          "summaryFr": "Le président ukrainien Volodymyr Zelensky qualifie les frappes de drones de « terreur russe absolument délibérée, effrontée et ignoble ».",
+          "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+          "summaryFr": "L'affaire a provoqué une onde de choc à Hong Kong en raison de l'importance de Choi et de la nature macabre de sa mort.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-03"
+          "id": "pol-2-2026-12-04"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-          "titleFr": "Tiger Global en pourparlers pour soutenir l’indien BharatPe en cas de forte baisse de valorisation",
+          "title": "T. Rowe Price raises $880M for late-stage startups",
+          "titleFr": "T. Rowe Price lève 880 millions de dollars pour les startups en phase avancée",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
-          "summaryFr": "BharatPe recherche environ 100 millions de dollars de nouveaux financements à différentes valorisations pour les investisseurs existants et nouveaux.",
+          "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+          "summaryFr": "T. Rowe Price, la société de 89 ans surtout connue pour ses fonds communs de placement, vient de lever environ 880 millions de dollars pour racheter de grandes startups comme Anthropic et Databricks avant leur introduction en bourse.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-03"
+          "id": "tech-1-2026-12-04"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-          "titleFr": "OpenAI annule la coupure du curseur après un nouvel accord avec SpaceX",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "titleFr": "La crédibilité du PDG de Nvidia, Jensen Huang, est mise à mal au Sénat",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-          "summaryFr": "Malgré la longue et mouvementée histoire des dirigeants de ces deux sociétés, OpenAI a finalement décidé de ne pas abandonner Cursor.",
+          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+          "summaryFr": "Les sénateurs des deux partis ont contesté la crédibilité du PDG de Nvidia, Jensen Huang, en le mettant sous pression sur la contrebande de puces vers la Chine, sa relation avec Trump et sa liaison avec un ancien cadre de Megaspeed.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-03"
+          "id": "tech-2-2026-12-04"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-          "titleFr": "Les législateurs américains affirment que le principal avocat de Nvidia a contredit Huang alors que le patron de la technologie devait être entendu publiquement",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "titleFr": "Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-          "summaryFr": "Le patron de Nvidia devrait être de nouveau interrogé jeudi par les législateurs américains, cette fois lors d'une audience publique retransmise en direct.",
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+          "summaryFr": "Le patron de Nvidia a été confronté à d'intenses critiques de la part des législateurs américains concernant la contrebande de puces IA, sa liaison avec un espion chinois présumé et les problèmes de sécurité nationale.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-03"
+          "id": "fd-1-2026-12-04"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-          "titleFr": "La Cour suprême américaine est divisée sur l'interdiction des fusils d'assaut utilisés dans de nombreuses fusillades de masse",
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "titleFr": "Ce que nous avons appris de l'audition tendue de Jensen Huang au Sénat",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-          "summaryFr": "Les neuf juges entendent des arguments sur la question de savoir si les interdictions sur les fusils comme les AR-15, qui ont été utilisés lors des récentes fusillades de masse, sont constitutionnelles.",
+          "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+          "summaryFr": "Au cours de l'audience, les sénateurs ont fait pression sur le patron de Nvidia au sujet d'informations faisant état de contrebande de puces vers la Chine, de ses relations extraconjugales et de sa réintégration dans l'entreprise.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-03"
+          "id": "fd-2-2026-12-04"
         }
       ]
     }
