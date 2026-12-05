@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
-  "formattedDate": "Vendredi 4 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Vendredi 4 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-05",
+  "formattedDate": "Samedi 5 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Samedi 5 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
-    "Politique : Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
-    "Tech & IA : T. Rowe Price lève 880 millions de dollars pour les startups en phase avancée"
+    "Économie : Les actions de Nvidia chutent et les marchés américains glissent en raison des préoccupations persistantes en matière d'IA",
+    "Politique : Un pilote sauvé après la chute d'un avion de combat américain dans le détroit d'Ormuz",
+    "Tech & IA : Dans un nouveau dossier auprès de la SEC, Nvidia reproche à ses propres patrons alors que l'enquête sur Huang se poursuit"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "titleFr": "Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
+          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "titleFr": "Les actions de Nvidia chutent et les marchés américains glissent en raison des préoccupations persistantes en matière d'IA",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-          "summaryFr": "Le patron de Nvidia a été confronté à d'intenses critiques de la part des législateurs américains concernant la contrebande de puces IA, sa liaison avec un espion chinois présumé et les problèmes de sécurité nationale.",
+          "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+          "summaryFr": "Plusieurs problèmes clés liés à la technologie et à l’IA pesaient sur les investisseurs, entraînant une baisse des actions clés de l’IA et des marchés américains au sens large.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-04"
+          "id": "eco-1-2026-12-05"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "The biggest revelations of Jensen Huang's week in Washington",
-          "titleFr": "Les plus grosses révélations de la semaine de Jensen Huang à Washington",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "titleFr": "Trump défend Jensen Huang au lendemain de l'interrogatoire du PDG de Nvidia au Congrès",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-          "summaryFr": "Le patron de Nvidia a été interrogé pendant de nombreuses heures par les législateurs lors d'audiences publiques et privées.",
+          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "summaryFr": "Le président américain a qualifié les puces d'« arme la plus puissante au monde » et a déclaré que Huang devait être protégé.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-04"
+          "id": "eco-2-2026-12-05"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "titleFr": "Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "titleFr": "Un pilote sauvé après la chute d'un avion de combat américain dans le détroit d'Ormuz",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-          "summaryFr": "Le patron de Nvidia a été confronté à d'intenses critiques de la part des législateurs américains concernant la contrebande de puces IA, sa liaison avec un espion chinois présumé et les problèmes de sécurité nationale.",
+          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+          "summaryFr": "Donald Trump affirme que le pilote \"est en pleine forme\" et que \"personne ne sait exactement ce qui est arrivé à l'avion\".",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-04"
+          "id": "pol-1-2026-12-05"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-          "titleFr": "L'ex-mari et la belle-famille de l'influenceuse hongkongaise Abby Choi reconnus coupables de son meurtre",
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "titleFr": "Pakistan : cinq morts et des otages étrangers capturés lors d'une attaque militante contre une mine",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
-          "summaryFr": "L'affaire a provoqué une onde de choc à Hong Kong en raison de l'importance de Choi et de la nature macabre de sa mort.",
+          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+          "summaryFr": "Des Australiens et des Sud-Africains feraient partie des otages du projet minier Reko Diq au Baloutchistan.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-04"
+          "id": "pol-2-2026-12-05"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "T. Rowe Price raises $880M for late-stage startups",
-          "titleFr": "T. Rowe Price lève 880 millions de dollars pour les startups en phase avancée",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "titleFr": "Dans un nouveau dossier auprès de la SEC, Nvidia reproche à ses propres patrons alors que l'enquête sur Huang se poursuit",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-          "summaryFr": "T. Rowe Price, la société de 89 ans surtout connue pour ses fonds communs de placement, vient de lever environ 880 millions de dollars pour racheter de grandes startups comme Anthropic et Databricks avant leur introduction en bourse.",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "summaryFr": "Expliquant pourquoi son rapport trimestriel est en retard, la société a souligné un problème de « ton au sommet ».",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-04"
+          "id": "tech-1-2026-12-05"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "titleFr": "La crédibilité du PDG de Nvidia, Jensen Huang, est mise à mal au Sénat",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "titleFr": "Le chiffre d’affaires annualisé d’OpenAI s’élèverait à 50 milliards de dollars",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-          "summaryFr": "Les sénateurs des deux partis ont contesté la crédibilité du PDG de Nvidia, Jensen Huang, en le mettant sous pression sur la contrebande de puces vers la Chine, sa relation avec Trump et sa liaison avec un ancien cadre de Megaspeed.",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "summaryFr": "Les revenus auraient stagné pour le trimestre, mais la société a également eu un problème de facturation avec ses deux nouveaux modèles Frontier, a-t-elle indiqué, et les revenus publicitaires pourraient s'améliorer.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-04"
+          "id": "tech-2-2026-12-05"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "titleFr": "Jensen Huang affirme que des puces d'IA ont été introduites clandestinement en Chine lors d'une audience meurtrière au Sénat",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "titleFr": "Huang a dit \"Je ne me souviens pas\" et \"Je ne sais pas\" plus de 250 fois lors d'un témoignage à huis clos.",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-          "summaryFr": "Le patron de Nvidia a été confronté à d'intenses critiques de la part des législateurs américains concernant la contrebande de puces IA, sa liaison avec un espion chinois présumé et les problèmes de sécurité nationale.",
+          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+          "summaryFr": "Des transcriptions récemment publiées montrent que le patron de Nvidia a dit \"Je ne me souviens pas\" 138 fois et \"Je ne sais pas\" 122 fois au cours de près de 12 heures de témoignage.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-04"
+          "id": "fd-1-2026-12-05"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "What we learned from Jensen Huang's tense Senate hearing",
-          "titleFr": "Ce que nous avons appris de l'audition tendue de Jensen Huang au Sénat",
+          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "titleFr": "L'ambassadeur américain à l'ONU, Mike Waltz, nommé nouveau secrétaire de presse de la Maison Blanche",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-          "summaryFr": "Au cours de l'audience, les sénateurs ont fait pression sur le patron de Nvidia au sujet d'informations faisant état de contrebande de puces vers la Chine, de ses relations extraconjugales et de sa réintégration dans l'entreprise.",
+          "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+          "summaryFr": "Waltz était auparavant conseiller à la sécurité nationale, mais a quitté son poste après avoir ajouté par erreur un journaliste à une discussion sensible de Signal.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-04"
+          "id": "fd-2-2026-12-05"
         }
       ]
     }
