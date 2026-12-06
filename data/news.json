@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-05",
-  "formattedDate": "Samedi 5 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Samedi 5 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-06",
+  "formattedDate": "Dimanche 6 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Dimanche 6 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Les actions de Nvidia chutent et les marchés américains glissent en raison des préoccupations persistantes en matière d'IA",
-    "Politique : Un pilote sauvé après la chute d'un avion de combat américain dans le détroit d'Ormuz",
-    "Tech & IA : Dans un nouveau dossier auprès de la SEC, Nvidia reproche à ses propres patrons alors que l'enquête sur Huang se poursuit"
+    "Économie : Le secrétaire d’État aux Affaires met en garde contre les lois visant à ralentir le développement de l’IA",
+    "Politique : Des foules se rassemblent sur la plage de Bondi pour marquer l'anniversaire de la fusillade de masse",
+    "Tech & IA : OpenAI et Anthropic affirment que les nouvelles vulnérabilités cryptographiques « ne constituent pas une menace immédiate »"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "titleFr": "Les actions de Nvidia chutent et les marchés américains glissent en raison des préoccupations persistantes en matière d'IA",
+          "title": "Business secretary warns against laws to slow AI development",
+          "titleFr": "Le secrétaire d’État aux Affaires met en garde contre les lois visant à ralentir le développement de l’IA",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-          "summaryFr": "Plusieurs problèmes clés liés à la technologie et à l’IA pesaient sur les investisseurs, entraînant une baisse des actions clés de l’IA et des marchés américains au sens large.",
+          "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+          "summaryFr": "Jonathan Reynolds affirme que bloquer les progrès dans le secteur signifierait que le Royaume-Uni perdrait l'accès aux nouveaux modèles.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-05"
+          "id": "eco-1-2026-12-06"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "titleFr": "Trump défend Jensen Huang au lendemain de l'interrogatoire du PDG de Nvidia au Congrès",
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "titleFr": "L'interrogatoire de Jensen Huang au Sénat n'est peut-être qu'un aperçu de ce que la grande technologie nous réserve",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "summaryFr": "Le président américain a qualifié les puces d'« arme la plus puissante au monde » et a déclaré que Huang devait être protégé.",
+          "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+          "summaryFr": "Les géants de la technologie se sont alliés aux républicains de Trump. Bientôt, les démocrates contrôleront le Congrès – et les dirigeants repensent",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-05"
+          "id": "eco-2-2026-12-06"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "titleFr": "Un pilote sauvé après la chute d'un avion de combat américain dans le détroit d'Ormuz",
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "titleFr": "Des foules se rassemblent sur la plage de Bondi pour marquer l'anniversaire de la fusillade de masse",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-          "summaryFr": "Donald Trump affirme que le pilote \"est en pleine forme\" et que \"personne ne sait exactement ce qui est arrivé à l'avion\".",
+          "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+          "summaryFr": "Des milliers de personnes se sont rassemblées à Sydney pour commémorer un an depuis une fusillade meurtrière lors d'une célébration de Hanoukka.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-05"
+          "id": "pol-1-2026-12-06"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-          "titleFr": "Pakistan : cinq morts et des otages étrangers capturés lors d'une attaque militante contre une mine",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "titleFr": "Le chef militaire du Hamas tué lors d'une frappe nocturne à Gaza",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-          "summaryFr": "Des Australiens et des Sud-Africains feraient partie des otages du projet minier Reko Diq au Baloutchistan.",
+          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+          "summaryFr": "L'armée israélienne affirme que Nafez Sabih, chef de la branche militaire du Hamas, a été tué « pour éliminer la menace qu'il représentait ».",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-05"
+          "id": "pol-2-2026-12-06"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "titleFr": "Dans un nouveau dossier auprès de la SEC, Nvidia reproche à ses propres patrons alors que l'enquête sur Huang se poursuit",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "titleFr": "OpenAI et Anthropic affirment que les nouvelles vulnérabilités cryptographiques « ne constituent pas une menace immédiate »",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-          "summaryFr": "Expliquant pourquoi son rapport trimestriel est en retard, la société a souligné un problème de « ton au sommet ».",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "summaryFr": "OpenAI et Anthropic ont publié une déclaration commune discutant de recherches récentes qui ont apparemment déclenché l'alarme auprès des agences de sécurité fédérales.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-05"
+          "id": "tech-1-2026-12-06"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "titleFr": "Le chiffre d’affaires annualisé d’OpenAI s’élèverait à 50 milliards de dollars",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "titleFr": "YouTube dit qu'il supprime les pistes « entièrement IA » des paiements d'abonnement",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-          "summaryFr": "Les revenus auraient stagné pour le trimestre, mais la société a également eu un problème de facturation avec ses deux nouveaux modèles Frontier, a-t-elle indiqué, et les revenus publicitaires pourraient s'améliorer.",
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "summaryFr": "YouTube n’a pas supprimé ou complètement démonétisé la musique générée par l’IA.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-05"
+          "id": "tech-2-2026-12-06"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-          "titleFr": "Huang a dit \"Je ne me souviens pas\" et \"Je ne sais pas\" plus de 250 fois lors d'un témoignage à huis clos.",
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "titleFr": "L'interrogatoire de Jensen Huang au Sénat n'est peut-être qu'un aperçu de ce que la grande technologie nous réserve",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-          "summaryFr": "Des transcriptions récemment publiées montrent que le patron de Nvidia a dit \"Je ne me souviens pas\" 138 fois et \"Je ne sais pas\" 122 fois au cours de près de 12 heures de témoignage.",
+          "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+          "summaryFr": "Les géants de la technologie se sont alliés aux républicains de Trump. Bientôt, les démocrates contrôleront le Congrès – et les dirigeants repensent",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-05"
+          "id": "fd-1-2026-12-06"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-          "titleFr": "L'ambassadeur américain à l'ONU, Mike Waltz, nommé nouveau secrétaire de presse de la Maison Blanche",
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "titleFr": "Le leader démocrate au Sénat, Chuck Schumer, ne cherchera pas à être réélu en 2028.",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-          "summaryFr": "Waltz était auparavant conseiller à la sécurité nationale, mais a quitté son poste après avoir ajouté par erreur un journaliste à une discussion sensible de Signal.",
+          "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+          "summaryFr": "Schumer a remporté les élections publiques pour la première fois en 1974 et sera le leader de la majorité au Sénat pendant ses deux dernières années au Congrès.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-05"
+          "id": "fd-2-2026-12-06"
         }
       ]
     }
