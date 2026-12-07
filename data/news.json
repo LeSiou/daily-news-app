@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-06",
-  "formattedDate": "Dimanche 6 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Dimanche 6 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-07",
+  "formattedDate": "Lundi 7 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Lundi 7 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Le secrétaire d’État aux Affaires met en garde contre les lois visant à ralentir le développement de l’IA",
-    "Politique : Des foules se rassemblent sur la plage de Bondi pour marquer l'anniversaire de la fusillade de masse",
-    "Tech & IA : OpenAI et Anthropic affirment que les nouvelles vulnérabilités cryptographiques « ne constituent pas une menace immédiate »"
+    "Économie : Les actions de Nvidia continuent de chuter alors que l'affaire Huang retarde le dépôt du dossier financier",
+    "Politique : Eizenkot en pourparlers pour élargir la coalition avant le vote qui renverserait Netanyahu au poste de Premier ministre israélien",
+    "Tech & IA : La chute du prix du Bitcoin a mis Trump Media dans une situation difficile"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Business secretary warns against laws to slow AI development",
-          "titleFr": "Le secrétaire d’État aux Affaires met en garde contre les lois visant à ralentir le développement de l’IA",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "titleFr": "Les actions de Nvidia continuent de chuter alors que l'affaire Huang retarde le dépôt du dossier financier",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-          "summaryFr": "Jonathan Reynolds affirme que bloquer les progrès dans le secteur signifierait que le Royaume-Uni perdrait l'accès aux nouveaux modèles.",
+          "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+          "summaryFr": "Le fabricant de puces a déclaré que ces faiblesses étaient liées à l'affaire Huang et à d'autres violations de la politique.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-06"
+          "id": "eco-1-2026-12-07"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-          "titleFr": "L'interrogatoire de Jensen Huang au Sénat n'est peut-être qu'un aperçu de ce que la grande technologie nous réserve",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "titleFr": "Tesla et SpaceX d'Elon Musk annulent les négociations sur une méga-fusion",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-          "summaryFr": "Les géants de la technologie se sont alliés aux républicains de Trump. Bientôt, les démocrates contrôleront le Congrès – et les dirigeants repensent",
+          "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+          "summaryFr": "Une combinaison des deux sociétés aurait marqué l’une des plus grandes fusions de l’histoire.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-06"
+          "id": "eco-2-2026-12-07"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-          "titleFr": "Des foules se rassemblent sur la plage de Bondi pour marquer l'anniversaire de la fusillade de masse",
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "titleFr": "Eizenkot en pourparlers pour élargir la coalition avant le vote qui renverserait Netanyahu au poste de Premier ministre israélien",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-          "summaryFr": "Des milliers de personnes se sont rassemblées à Sydney pour commémorer un an depuis une fusillade meurtrière lors d'une célébration de Hanoukka.",
+          "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+          "summaryFr": "Gadi Eisenkot négocie depuis des semaines avec d’anciens partenaires de coalition de Benjamin Netanyahu.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-06"
+          "id": "pol-1-2026-12-07"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "titleFr": "Le chef militaire du Hamas tué lors d'une frappe nocturne à Gaza",
+          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+          "titleFr": "Le projet d'Eizenkot pourrait faire de lui le prochain Premier ministre d'Israël, mais c'est un pari",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-          "summaryFr": "L'armée israélienne affirme que Nafez Sabih, chef de la branche militaire du Hamas, a été tué « pour éliminer la menace qu'il représentait ».",
+          "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+          "summaryFr": "Le Parlement divisé doit approuver le nouveau gouvernement de Gadi Eizenkot lors d'un vote de confiance précaire dans les sept prochains jours.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-06"
+          "id": "pol-2-2026-12-07"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "titleFr": "OpenAI et Anthropic affirment que les nouvelles vulnérabilités cryptographiques « ne constituent pas une menace immédiate »",
+          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+          "titleFr": "La chute du prix du Bitcoin a mis Trump Media dans une situation difficile",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-          "summaryFr": "OpenAI et Anthropic ont publié une déclaration commune discutant de recherches récentes qui ont apparemment déclenché l'alarme auprès des agences de sécurité fédérales.",
+          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "summaryFr": "TMTG a emprunté 450 millions de dollars à Coinbase et Blockchain.com plus tôt cette année, soutenus par le stock de bitcoins de la société. Aujourd’hui, le prix du Bitcoin a suffisamment baissé pour déclencher un appel de marge, obligeant essentiellement TMTG à payer.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-06"
+          "id": "tech-1-2026-12-07"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "titleFr": "YouTube dit qu'il supprime les pistes « entièrement IA » des paiements d'abonnement",
+          "title": "Reddit tightens teens’ access to chat, mature content, and more",
+          "titleFr": "Reddit restreint l’accès des adolescents au chat, au contenu réservé aux adultes et bien plus encore",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-          "summaryFr": "YouTube n’a pas supprimé ou complètement démonétisé la musique générée par l’IA.",
+          "summary": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+          "summaryFr": "La plateforme sociale désactive l'accès des adolescents aux profils publics et aux abonnés, et permettra désormais uniquement aux adolescents de lancer des demandes de chat et les empêchera de recevoir des demandes d'autres utilisateurs.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-06"
+          "id": "tech-2-2026-12-07"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-          "titleFr": "L'interrogatoire de Jensen Huang au Sénat n'est peut-être qu'un aperçu de ce que la grande technologie nous réserve",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "titleFr": "Les actions de Nvidia continuent de chuter alors que l'affaire Huang retarde le dépôt du dossier financier",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-          "summaryFr": "Les géants de la technologie se sont alliés aux républicains de Trump. Bientôt, les démocrates contrôleront le Congrès – et les dirigeants repensent",
+          "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+          "summaryFr": "Le fabricant de puces a déclaré que ces faiblesses étaient liées à l'affaire Huang et à d'autres violations de la politique.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-06"
+          "id": "fd-1-2026-12-07"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "titleFr": "Le leader démocrate au Sénat, Chuck Schumer, ne cherchera pas à être réélu en 2028.",
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "titleFr": "Les New-Yorkais défilent en hommage au chef immigré tué dans une attaque dans le métro",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
-          "summaryFr": "Schumer a remporté les élections publiques pour la première fois en 1974 et sera le leader de la majorité au Sénat pendant ses deux dernières années au Congrès.",
+          "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+          "summaryFr": "Liang Jie Cai, un chef de 42 ans et immigrant chinois, rentrait du travail en train en novembre lorsque trois adolescents l'ont agressé.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-06"
+          "id": "fd-2-2026-12-07"
         }
       ]
     }
