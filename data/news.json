@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-07",
-  "formattedDate": "Lundi 7 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Lundi 7 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-08",
+  "formattedDate": "Mardi 8 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Mardi 8 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Les actions de Nvidia continuent de chuter alors que l'affaire Huang retarde le dépôt du dossier financier",
-    "Politique : Eizenkot en pourparlers pour élargir la coalition avant le vote qui renverserait Netanyahu au poste de Premier ministre israélien",
-    "Tech & IA : La chute du prix du Bitcoin a mis Trump Media dans une situation difficile"
+    "Économie : Un dirigeant lié à Megaspeed accusé de complot visant à détourner les puces Nvidia vers la Chine",
+    "Politique : Le monde est en sursis avec la sécurité de l’IA, prévient Microsoft",
+    "Tech & IA : Les États-Unis accusent 3 hommes d'avoir détourné des GPU Nvidia pour les vendre à Megaspeed"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "titleFr": "Les actions de Nvidia continuent de chuter alors que l'affaire Huang retarde le dépôt du dossier financier",
+          "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "titleFr": "Un dirigeant lié à Megaspeed accusé de complot visant à détourner les puces Nvidia vers la Chine",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-          "summaryFr": "Le fabricant de puces a déclaré que ces faiblesses étaient liées à l'affaire Huang et à d'autres violations de la politique.",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "summaryFr": "Megaspeed est une firme singapourienne au cœur du scandale en cours autour de Nvidia.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-07"
+          "id": "eco-1-2026-12-08"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "titleFr": "Tesla et SpaceX d'Elon Musk annulent les négociations sur une méga-fusion",
+          "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+          "titleFr": "« Frappez plus fort ! » - Les entreprises de livraison de colis pourraient être confrontées à des règles plus strictes",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-          "summaryFr": "Une combinaison des deux sociétés aurait marqué l’une des plus grandes fusions de l’histoire.",
+          "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+          "summaryFr": "Le régulateur Ofcom affirme que trop de clients rencontrent des difficultés avec la livraison de colis.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-07"
+          "id": "eco-2-2026-12-08"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-          "titleFr": "Eizenkot en pourparlers pour élargir la coalition avant le vote qui renverserait Netanyahu au poste de Premier ministre israélien",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "titleFr": "Le monde est en sursis avec la sécurité de l’IA, prévient Microsoft",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-          "summaryFr": "Gadi Eisenkot négocie depuis des semaines avec d’anciens partenaires de coalition de Benjamin Netanyahu.",
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "summaryFr": "Le président de Microsoft, Brad Smith, a déclaré que le monde ne devrait pas attendre « quelque chose de véritablement catastrophique » avant d'agir.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-07"
+          "id": "pol-1-2026-12-08"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-          "titleFr": "Le projet d'Eizenkot pourrait faire de lui le prochain Premier ministre d'Israël, mais c'est un pari",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "titleFr": "L'extrême droite prend le pouvoir en Allemagne pour la première fois depuis la Seconde Guerre mondiale",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-          "summaryFr": "Le Parlement divisé doit approuver le nouveau gouvernement de Gadi Eizenkot lors d'un vote de confiance précaire dans les sept prochains jours.",
+          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+          "summaryFr": "La chancelière allemande met en garde contre un « tournant profond » après l'arrivée d'Ulrich Siegmund, de l'AfD, à la tête de la Saxe-Anhalt.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-07"
+          "id": "pol-2-2026-12-08"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-          "titleFr": "La chute du prix du Bitcoin a mis Trump Media dans une situation difficile",
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "titleFr": "Les États-Unis accusent 3 hommes d'avoir détourné des GPU Nvidia pour les vendre à Megaspeed",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
-          "summaryFr": "TMTG a emprunté 450 millions de dollars à Coinbase et Blockchain.com plus tôt cette année, soutenus par le stock de bitcoins de la société. Aujourd’hui, le prix du Bitcoin a suffisamment baissé pour déclencher un appel de marge, obligeant essentiellement TMTG à payer.",
+          "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+          "summaryFr": "Les hommes sont accusés de violation de la loi sur la réforme du contrôle des exportations, de complot en vue de faire passer des marchandises en contrebande et de complot en vue de frauder les États-Unis.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-07"
+          "id": "tech-1-2026-12-08"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Reddit tightens teens’ access to chat, mature content, and more",
-          "titleFr": "Reddit restreint l’accès des adolescents au chat, au contenu réservé aux adultes et bien plus encore",
+          "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+          "titleFr": "Le nouveau modèle d'image de Google, Nano Banana 3, apporte des fonctionnalités d'édition non destructives avec prise en charge des calques",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
-          "summaryFr": "La plateforme sociale désactive l'accès des adolescents aux profils publics et aux abonnés, et permettra désormais uniquement aux adolescents de lancer des demandes de chat et les empêchera de recevoir des demandes d'autres utilisateurs.",
+          "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+          "summaryFr": "La société affirme que le modèle est meilleur que ses prédécesseurs pour différencier les objets, peut diviser une image en calques et gérer les modifications sur plusieurs tours.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-07"
+          "id": "tech-2-2026-12-08"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "titleFr": "Les actions de Nvidia continuent de chuter alors que l'affaire Huang retarde le dépôt du dossier financier",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "titleFr": "Alexandria Ocasio-Cortez sera candidate au Sénat en 2028",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-          "summaryFr": "Le fabricant de puces a déclaré que ces faiblesses étaient liées à l'affaire Huang et à d'autres violations de la politique.",
+          "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+          "summaryFr": "Elle cherche à remplacer le chef de la minorité sénatoriale Chuck Schumer, qui a récemment annoncé qu'il prendrait sa retraite.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-07"
+          "id": "fd-1-2026-12-08"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-          "titleFr": "Les New-Yorkais défilent en hommage au chef immigré tué dans une attaque dans le métro",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "titleFr": "Le Pentagone se prépare à retirer ses troupes d'Europe et à suspendre son aide à l'Ukraine en cas de fermeture du gouvernement américain",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-          "summaryFr": "Liang Jie Cai, un chef de 42 ans et immigrant chinois, rentrait du travail en train en novembre lorsque trois adolescents l'ont agressé.",
+          "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+          "summaryFr": "Cette décision vise à faire pression sur les démocrates et les républicains pour qu'ils parviennent à un accord sur un budget avant la date limite du 11 décembre.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-07"
+          "id": "fd-2-2026-12-08"
         }
       ]
     }
