@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
-  "formattedDate": "Mardi 8 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Mardi 8 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-09",
+  "formattedDate": "Mercredi 9 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Mercredi 9 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Un dirigeant lié à Megaspeed accusé de complot visant à détourner les puces Nvidia vers la Chine",
-    "Politique : Le monde est en sursis avec la sécurité de l’IA, prévient Microsoft",
-    "Tech & IA : Les États-Unis accusent 3 hommes d'avoir détourné des GPU Nvidia pour les vendre à Megaspeed"
+    "Économie : Les entreprises doivent corriger les vulnérabilités des logiciels Microsoft",
+    "Politique : Eisenkot élargit sa coalition avant le vote grâce à un accord conclu avec le parti ultra-orthodoxe",
+    "Tech & IA : La startup de recherche d'IA Exa lève 500 millions de dollars pour une valorisation de 7 milliards de dollars, soit une multiplication par 3 en 7 mois"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-          "titleFr": "Un dirigeant lié à Megaspeed accusé de complot visant à détourner les puces Nvidia vers la Chine",
+          "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+          "titleFr": "Les entreprises doivent corriger les vulnérabilités des logiciels Microsoft",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-          "summaryFr": "Megaspeed est une firme singapourienne au cœur du scandale en cours autour de Nvidia.",
+          "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+          "summaryFr": "Le NCSC affirme que cette faiblesse pourrait permettre à des acteurs malveillants d'exécuter du code à distance sur un ordinateur.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-08"
+          "id": "eco-1-2026-12-09"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-          "titleFr": "« Frappez plus fort ! » - Les entreprises de livraison de colis pourraient être confrontées à des règles plus strictes",
+          "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+          "titleFr": "Numéros NI et informations de compte volés lors de la cyberattaque de Hargreaves Lansdown",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-          "summaryFr": "Le régulateur Ofcom affirme que trop de clients rencontrent des difficultés avec la livraison de colis.",
+          "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+          "summaryFr": "D'autres informations personnelles, notamment les noms et les dates de naissance, ont été compromises lors de l'incident.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-08"
+          "id": "eco-2-2026-12-09"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "titleFr": "Le monde est en sursis avec la sécurité de l’IA, prévient Microsoft",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "titleFr": "Eisenkot élargit sa coalition avant le vote grâce à un accord conclu avec le parti ultra-orthodoxe",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-          "summaryFr": "Le président de Microsoft, Brad Smith, a déclaré que le monde ne devrait pas attendre « quelque chose de véritablement catastrophique » avant d'agir.",
+          "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+          "summaryFr": "Le chef de l’opposition a besoin d’une majorité simple lors du vote de confiance actuellement prévu jeudi pour succéder au Premier ministre Benjamin Netanyahu.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-08"
+          "id": "pol-1-2026-12-09"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "titleFr": "L'extrême droite prend le pouvoir en Allemagne pour la première fois depuis la Seconde Guerre mondiale",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "titleFr": "L'Iran est paralysé en raison d'une épidémie de grippe et d'une pénurie de gaz",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-          "summaryFr": "La chancelière allemande met en garde contre un « tournant profond » après l'arrivée d'Ulrich Siegmund, de l'AfD, à la tête de la Saxe-Anhalt.",
+          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "summaryFr": "Les dirigeants iraniens ont prévenu que cet hiver serait pire en raison des attaques américaines contre leurs infrastructures gazières.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-08"
+          "id": "pol-2-2026-12-09"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-          "titleFr": "Les États-Unis accusent 3 hommes d'avoir détourné des GPU Nvidia pour les vendre à Megaspeed",
+          "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+          "titleFr": "La startup de recherche d'IA Exa lève 500 millions de dollars pour une valorisation de 7 milliards de dollars, soit une multiplication par 3 en 7 mois",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-          "summaryFr": "Les hommes sont accusés de violation de la loi sur la réforme du contrôle des exportations, de complot en vue de faire passer des marchandises en contrebande et de complot en vue de frauder les États-Unis.",
+          "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+          "summaryFr": "Après avoir levé 750 millions de dollars en sept mois, Exa, le moteur de recherche d'agents IA, affirme désormais que sa nouvelle mission est \"d'organiser toutes les informations du monde\", un peu comme celle de Google à ses débuts.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-08"
+          "id": "tech-1-2026-12-09"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
-          "titleFr": "Le nouveau modèle d'image de Google, Nano Banana 3, apporte des fonctionnalités d'édition non destructives avec prise en charge des calques",
+          "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+          "titleFr": "La nouvelle page d'exploration de Claude vous permettra de trouver des artefacts créés par vos collègues",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-          "summaryFr": "La société affirme que le modèle est meilleur que ses prédécesseurs pour différencier les objets, peut diviser une image en calques et gérer les modifications sur plusieurs tours.",
+          "summary": "Anthropic is also releasing a curated page of public artifacts.",
+          "summaryFr": "Anthropic publie également une page organisée d'artefacts publics.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-08"
+          "id": "tech-2-2026-12-09"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-          "titleFr": "Alexandria Ocasio-Cortez sera candidate au Sénat en 2028",
+          "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+          "titleFr": "« Nous craignons pour nos vies » : les migrants cubains expulsés par les États-Unis vers l'Afrique laissés dans l'incertitude",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-          "summaryFr": "Elle cherche à remplacer le chef de la minorité sénatoriale Chuck Schumer, qui a récemment annoncé qu'il prendrait sa retraite.",
+          "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents.",
+          "summaryFr": "Les migrants envoyés en République centrafricaine déclarent à la BBC qu'ils se sont retrouvés bloqués sans aucun document d'identité.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-08"
+          "id": "fd-1-2026-12-09"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "titleFr": "Le Pentagone se prépare à retirer ses troupes d'Europe et à suspendre son aide à l'Ukraine en cas de fermeture du gouvernement américain",
+          "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+          "titleFr": "Megaspeed nie tout lien avec un homme accusé d'avoir détourné des puces Nvidia vers la Chine",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-          "summaryFr": "Cette décision vise à faire pression sur les démocrates et les républicains pour qu'ils parviennent à un accord sur un budget avant la date limite du 11 décembre.",
+          "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+          "summaryFr": "Le patron de Megaspeed a déclaré qu'un homme prétendant agir au nom de l'entreprise n'avait \"jamais été autorisé\" à le faire.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-08"
+          "id": "fd-2-2026-12-09"
         }
       ]
     }
