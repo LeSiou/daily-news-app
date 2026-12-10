@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-09",
-  "formattedDate": "Mercredi 9 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Mercredi 9 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-10",
+  "formattedDate": "Jeudi 10 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Jeudi 10 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Les entreprises doivent corriger les vulnérabilités des logiciels Microsoft",
-    "Politique : Eisenkot élargit sa coalition avant le vote grâce à un accord conclu avec le parti ultra-orthodoxe",
-    "Tech & IA : La startup de recherche d'IA Exa lève 500 millions de dollars pour une valorisation de 7 milliards de dollars, soit une multiplication par 3 en 7 mois"
+    "Économie : Huang dit que Nvidia va réviser son modèle de vente de puces face aux problèmes de contrebande",
+    "Politique : L'acheteur de la « robe de vengeance » de la princesse Diana, d'une valeur de 5,8 millions de dollars, révélé",
+    "Tech & IA : Voici le plan de Jensen Huang pour arrêter le détournement des puces Nvidia"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-          "titleFr": "Les entreprises doivent corriger les vulnérabilités des logiciels Microsoft",
+          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "titleFr": "Huang dit que Nvidia va réviser son modèle de vente de puces face aux problèmes de contrebande",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-          "summaryFr": "Le NCSC affirme que cette faiblesse pourrait permettre à des acteurs malveillants d'exécuter du code à distance sur un ordinateur.",
+          "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+          "summaryFr": "Les remarques de Huang devant les législateurs américains interviennent quelques jours seulement après qu'il ait admis que les puces d'IA de l'entreprise avaient été introduites clandestinement en Chine, alimentant les inquiétudes quant à la sécurité nationale.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-09"
+          "id": "eco-1-2026-12-10"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-          "titleFr": "Numéros NI et informations de compte volés lors de la cyberattaque de Hargreaves Lansdown",
+          "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+          "titleFr": "Un supermarché islandais a acheté un avion avant que son patron ne devienne champion du coût de la vie au Royaume-Uni",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Other personal information including names and dates of birth was compromised in the incident.",
-          "summaryFr": "D'autres informations personnelles, notamment les noms et les dates de naissance, ont été compromises lors de l'incident.",
+          "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+          "summaryFr": "L'Islande a acheté un jet privé peu de temps avant que son patron ne devienne le tsar du gouvernement en matière de coût de la vie.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-09"
+          "id": "eco-2-2026-12-10"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-          "titleFr": "Eisenkot élargit sa coalition avant le vote grâce à un accord conclu avec le parti ultra-orthodoxe",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "titleFr": "L'acheteur de la « robe de vengeance » de la princesse Diana, d'une valeur de 5,8 millions de dollars, révélé",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-          "summaryFr": "Le chef de l’opposition a besoin d’une majorité simple lors du vote de confiance actuellement prévu jeudi pour succéder au Premier ministre Benjamin Netanyahu.",
+          "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+          "summaryFr": "L'acheteur prévoit d'exposer la robe emblématique que portait la princesse Diana en 1994 dans le cadre d'une exposition à Paris l'été prochain.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-09"
+          "id": "pol-1-2026-12-10"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "titleFr": "L'Iran est paralysé en raison d'une épidémie de grippe et d'une pénurie de gaz",
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "titleFr": "Une frappe ukrainienne sur la ville russe de Taganrog fait 14 morts, selon les autorités",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-          "summaryFr": "Les dirigeants iraniens ont prévenu que cet hiver serait pire en raison des attaques américaines contre leurs infrastructures gazières.",
+          "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+          "summaryFr": "Neuf personnes étaient toujours portées disparues après l'attaque de mercredi, ont indiqué les autorités locales.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-09"
+          "id": "pol-2-2026-12-10"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-          "titleFr": "La startup de recherche d'IA Exa lève 500 millions de dollars pour une valorisation de 7 milliards de dollars, soit une multiplication par 3 en 7 mois",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "titleFr": "Voici le plan de Jensen Huang pour arrêter le détournement des puces Nvidia",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-          "summaryFr": "Après avoir levé 750 millions de dollars en sept mois, Exa, le moteur de recherche d'agents IA, affirme désormais que sa nouvelle mission est \"d'organiser toutes les informations du monde\", un peu comme celle de Google à ses débuts.",
+          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+          "summaryFr": "Le PDG de Nvidia, en difficulté, a témoigné devant le Congrès pour la troisième fois ce mois-ci.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-09"
+          "id": "tech-1-2026-12-10"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-          "titleFr": "La nouvelle page d'exploration de Claude vous permettra de trouver des artefacts créés par vos collègues",
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "titleFr": "Un ingénieur de Google démissionne en raison du « rythme imprudent du développement de l’IA »",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Anthropic is also releasing a curated page of public artifacts.",
-          "summaryFr": "Anthropic publie également une page organisée d'artefacts publics.",
+          "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+          "summaryFr": "Après 14 ans chez Google, l'ingénieur Jeff Klinger a publiquement démissionné en raison de la rupture de l'entreprise avec sa position sur la construction d'armes IA et son « rythme imprudent de développement de l'IA ».",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-09"
+          "id": "tech-2-2026-12-10"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
-          "titleFr": "« Nous craignons pour nos vies » : les migrants cubains expulsés par les États-Unis vers l'Afrique laissés dans l'incertitude",
+          "title": "Luigi Mangione must face state murder trial, New York court rules",
+          "titleFr": "Luigi Mangione doit être jugé pour meurtre, selon un tribunal de New York",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents.",
-          "summaryFr": "Les migrants envoyés en République centrafricaine déclarent à la BBC qu'ils se sont retrouvés bloqués sans aucun document d'identité.",
+          "summary": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder.",
+          "summaryFr": "Mangione a reconnu devant un tribunal fédéral le meurtre d'un responsable de l'assurance maladie, mais ses avocats soutiennent qu'il ne devrait pas faire l'objet d'un deuxième procès pour le même meurtre.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-09"
+          "id": "fd-1-2026-12-10"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-          "titleFr": "Megaspeed nie tout lien avec un homme accusé d'avoir détourné des puces Nvidia vers la Chine",
+          "title": "Don McLean, singer of American Pie, dies at 81",
+          "titleFr": "Don McLean, chanteur d'American Pie, est décédé à 81 ans",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-          "summaryFr": "Le patron de Megaspeed a déclaré qu'un homme prétendant agir au nom de l'entreprise n'avait \"jamais été autorisé\" à le faire.",
+          "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+          "summaryFr": "Le chanteur folk américain Don McLean, dont les chansons incluent le tube American Pie de 1971, est décédé à l'âge de 81 ans.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-09"
+          "id": "fd-2-2026-12-10"
         }
       ]
     }
