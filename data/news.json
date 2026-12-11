@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-10",
-  "formattedDate": "Jeudi 10 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Jeudi 10 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-11",
+  "formattedDate": "Vendredi 11 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Vendredi 11 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Huang dit que Nvidia va réviser son modèle de vente de puces face aux problèmes de contrebande",
-    "Politique : L'acheteur de la « robe de vengeance » de la princesse Diana, d'une valeur de 5,8 millions de dollars, révélé",
-    "Tech & IA : Voici le plan de Jensen Huang pour arrêter le détournement des puces Nvidia"
+    "Économie : Ryanair signale une violation de données affectant un demi-million de passagers",
+    "Politique : Zelensky condamne la frappe russe \"insensée\" contre un bus alors que les attaques font 29 morts en Ukraine",
+    "Tech & IA : SpaceX construit un mur de 64 pieds autour de son centre de données. Est-ce que cela arrêtera les plaintes ?"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-          "titleFr": "Huang dit que Nvidia va réviser son modèle de vente de puces face aux problèmes de contrebande",
+          "title": "Ryanair reports data breach, affecting half a million passengers",
+          "titleFr": "Ryanair signale une violation de données affectant un demi-million de passagers",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-          "summaryFr": "Les remarques de Huang devant les législateurs américains interviennent quelques jours seulement après qu'il ait admis que les puces d'IA de l'entreprise avaient été introduites clandestinement en Chine, alimentant les inquiétudes quant à la sécurité nationale.",
+          "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+          "summaryFr": "La plateforme de vente britannique Gumtree a également signalé un « incident de cybersécurité » affectant les informations privées des clients.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-10"
+          "id": "eco-1-2026-12-11"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-          "titleFr": "Un supermarché islandais a acheté un avion avant que son patron ne devienne champion du coût de la vie au Royaume-Uni",
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "titleFr": "Jensen Huang ne savait pas s'il disposait d'une autorisation de sécurité. Comment est-ce possible ?",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-          "summaryFr": "L'Islande a acheté un jet privé peu de temps avant que son patron ne devienne le tsar du gouvernement en matière de coût de la vie.",
+          "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+          "summaryFr": "Le témoignage du patron de Nvidia devant les législateurs américains a soulevé davantage de questions sur son approche des questions de sécurité nationale.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-10"
+          "id": "eco-2-2026-12-11"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-          "titleFr": "L'acheteur de la « robe de vengeance » de la princesse Diana, d'une valeur de 5,8 millions de dollars, révélé",
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "titleFr": "Zelensky condamne la frappe russe \"insensée\" contre un bus alors que les attaques font 29 morts en Ukraine",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-          "summaryFr": "L'acheteur prévoit d'exposer la robe emblématique que portait la princesse Diana en 1994 dans le cadre d'une exposition à Paris l'été prochain.",
+          "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+          "summaryFr": "Au moins 25 morts dans des frappes contre des bus dans une ville, après la mort de trois hauts responsables militaires ukrainiens dans l'explosion d'une voiture à Kiev",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-10"
+          "id": "pol-1-2026-12-11"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-          "titleFr": "Une frappe ukrainienne sur la ville russe de Taganrog fait 14 morts, selon les autorités",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "titleFr": "L’Ukraine et la Russie signalent leur soutien aux cessez-le-feu de Noël et du Nouvel An soutenus par Trump",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-          "summaryFr": "Neuf personnes étaient toujours portées disparues après l'attaque de mercredi, ont indiqué les autorités locales.",
+          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "summaryFr": "Poutine et Zelensky ont eu des appels séparés avec Trump pour discuter d'un projet d'échange de prisonniers et de propositions de cessez-le-feu.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-10"
+          "id": "pol-2-2026-12-11"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-          "titleFr": "Voici le plan de Jensen Huang pour arrêter le détournement des puces Nvidia",
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "titleFr": "SpaceX construit un mur de 64 pieds autour de son centre de données. Est-ce que cela arrêtera les plaintes ?",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-          "summaryFr": "Le PDG de Nvidia, en difficulté, a témoigné devant le Congrès pour la troisième fois ce mois-ci.",
+          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+          "summaryFr": "Les centres de données Colossus de SpaceX ont été la cible de poursuites judiciaires, affirmant qu'ils constituaient des nuisances sonores. Peut-être qu’un mur arrangerait les choses ?",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-10"
+          "id": "tech-1-2026-12-11"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Google engineer resigns over ‘reckless pace of AI development’",
-          "titleFr": "Un ingénieur de Google démissionne en raison du « rythme imprudent du développement de l’IA »",
+          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+          "titleFr": "Le co-fondateur d'Anthropic, Tom Brown, donne aux enfants une part du boom de l'IA",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-          "summaryFr": "Après 14 ans chez Google, l'ingénieur Jeff Klinger a publiquement démissionné en raison de la rupture de l'entreprise avec sa position sur la construction d'armes IA et son « rythme imprudent de développement de l'IA ».",
+          "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+          "summaryFr": "Chaque enfant américain né entre 2022 et 2026 est sur le point de recevoir une part d’Anthropic, grâce à l’un de ses fondateurs.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-10"
+          "id": "tech-2-2026-12-11"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Luigi Mangione must face state murder trial, New York court rules",
-          "titleFr": "Luigi Mangione doit être jugé pour meurtre, selon un tribunal de New York",
+          "title": "What does Israel's new leader mean for the US and Trump?",
+          "titleFr": "Que signifie le nouveau dirigeant israélien pour les États-Unis et Trump ?",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder.",
-          "summaryFr": "Mangione a reconnu devant un tribunal fédéral le meurtre d'un responsable de l'assurance maladie, mais ses avocats soutiennent qu'il ne devrait pas faire l'objet d'un deuxième procès pour le même meurtre.",
+          "summary": "With Benjamin Netanyahu out of power, US President Donald Trump faces building a relationship with Israel's new leader. The BBC's Tom Bateman examines what comes next.",
+          "summaryFr": "Avec le départ de Benjamin Netanyahu du pouvoir, le président américain Donald Trump doit établir une relation avec le nouveau dirigeant israélien. Tom Bateman de la BBC examine ce qui va suivre.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-10"
+          "id": "fd-1-2026-12-11"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Don McLean, singer of American Pie, dies at 81",
-          "titleFr": "Don McLean, chanteur d'American Pie, est décédé à 81 ans",
+          "title": "Senate moves closer to averting US government shutdown",
+          "titleFr": "Le Sénat se rapproche de la possibilité d’éviter la fermeture du gouvernement américain",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
-          "summaryFr": "Le chanteur folk américain Don McLean, dont les chansons incluent le tube American Pie de 1971, est décédé à l'âge de 81 ans.",
+          "summary": "The Senate advances spending legislation already passed by the House, paving the way for a final vote later on Friday.",
+          "summaryFr": "Le Sénat fait progresser la législation en matière de dépenses déjà adoptée par la Chambre, ouvrant la voie à un vote final plus tard vendredi.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-10"
+          "id": "fd-2-2026-12-11"
         }
       ]
     }
