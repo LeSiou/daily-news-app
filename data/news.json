@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-11",
-  "formattedDate": "Vendredi 11 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Vendredi 11 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-12",
+  "formattedDate": "Samedi 12 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Samedi 12 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Ryanair signale une violation de données affectant un demi-million de passagers",
-    "Politique : Zelensky condamne la frappe russe \"insensée\" contre un bus alors que les attaques font 29 morts en Ukraine",
-    "Tech & IA : SpaceX construit un mur de 64 pieds autour de son centre de données. Est-ce que cela arrêtera les plaintes ?"
+    "Économie : Ryanair et Jet2 victimes d'une violation de données sur 575 000 passagers",
+    "Politique : Une explosion dans une usine d'explosifs en Serbie fait 11 morts et plus de 1 700 blessés",
+    "Tech & IA : Google a peut-être interrompu son travail avec la startup d'étiquetage des données Mercor"
   ],
   "categories": [
     {
@@ -17,16 +17,16 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Ryanair reports data breach, affecting half a million passengers",
-          "titleFr": "Ryanair signale une violation de données affectant un demi-million de passagers",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "titleFr": "Ryanair et Jet2 victimes d'une violation de données sur 575 000 passagers",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-          "summaryFr": "La plateforme de vente britannique Gumtree a également signalé un « incident de cybersécurité » affectant les informations privées des clients.",
+          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "summaryFr": "Ryanair a déclaré que la violation de données concernait environ 500 000 passagers, tandis que Jet2 a déclaré que 75 000 clients avaient vu leurs « données personnelles limitées » affectées.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-11"
+          "id": "eco-1-2026-12-12"
         },
         {
           "isInternational": true,
@@ -40,7 +40,7 @@
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-11"
+          "id": "eco-2-2026-12-12"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "titleFr": "Zelensky condamne la frappe russe \"insensée\" contre un bus alors que les attaques font 29 morts en Ukraine",
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "titleFr": "Une explosion dans une usine d'explosifs en Serbie fait 11 morts et plus de 1 700 blessés",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-          "summaryFr": "Au moins 25 morts dans des frappes contre des bus dans une ville, après la mort de trois hauts responsables militaires ukrainiens dans l'explosion d'une voiture à Kiev",
+          "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+          "summaryFr": "L'enquête sismologique du pays indique avoir enregistré plus de 10 détonations en 15 minutes dans la région.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-11"
+          "id": "pol-1-2026-12-12"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "titleFr": "L’Ukraine et la Russie signalent leur soutien aux cessez-le-feu de Noël et du Nouvel An soutenus par Trump",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "titleFr": "\"C'est une catastrophe\": l'explosion instantanée déchire une usine d'explosifs en Serbie",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-          "summaryFr": "Poutine et Zelensky ont eu des appels séparés avec Trump pour discuter d'un projet d'échange de prisonniers et de propositions de cessez-le-feu.",
+          "summary": "A number of people are dead and hundreds injured, local officials say.",
+          "summaryFr": "Plusieurs personnes sont mortes et des centaines ont été blessées, selon les autorités locales.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-11"
+          "id": "pol-2-2026-12-12"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "titleFr": "SpaceX construit un mur de 64 pieds autour de son centre de données. Est-ce que cela arrêtera les plaintes ?",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "titleFr": "Google a peut-être interrompu son travail avec la startup d'étiquetage des données Mercor",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-          "summaryFr": "Les centres de données Colossus de SpaceX ont été la cible de poursuites judiciaires, affirmant qu'ils constituaient des nuisances sonores. Peut-être qu’un mur arrangerait les choses ?",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "summaryFr": "La nouvelle n'a visiblement aucun rapport avec les accusations concernant les activités de Mercor en Chine.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-11"
+          "id": "tech-1-2026-12-12"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-          "titleFr": "Le co-fondateur d'Anthropic, Tom Brown, donne aux enfants une part du boom de l'IA",
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "titleFr": "Vous avez fini d'être obsédé par Spotify Wrapped ? Rencontrez les imitateurs",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-          "summaryFr": "Chaque enfant américain né entre 2022 et 2026 est sur le point de recevoir une part d’Anthropic, grâce à l’un de ses fondateurs.",
+          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+          "summaryFr": "Une fois que vous avez fini d'être obsédé par Spotify Wrapped 2026 et votre mystérieux jumeau audio, voici d'autres imitateurs à découvrir.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-11"
+          "id": "tech-2-2026-12-12"
         }
       ]
     },
@@ -125,6 +125,20 @@
         {
           "isInternational": true,
           "language": "en",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "titleFr": "Une personne tuée dans une « attaque ciblée contre la communauté musulmane » à la mosquée de Milwaukee",
+          "source": "BBC International",
+          "time": "08h00",
+          "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+          "summaryFr": "Le suspect de 19 ans, qui a été abattu par un individu armé, portait un gilet pare-balles avec une croix gammée dessus.",
+          "impact": "Global market & political signal via BBC International",
+          "impactFr": "Signal international majeur via BBC International",
+          "badge": "Société",
+          "id": "fd-1-2026-12-12"
+        },
+        {
+          "isInternational": true,
+          "language": "en",
           "title": "What does Israel's new leader mean for the US and Trump?",
           "titleFr": "Que signifie le nouveau dirigeant israélien pour les États-Unis et Trump ?",
           "source": "BBC International",
@@ -134,21 +148,7 @@
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-11"
-        },
-        {
-          "isInternational": true,
-          "language": "en",
-          "title": "Senate moves closer to averting US government shutdown",
-          "titleFr": "Le Sénat se rapproche de la possibilité d’éviter la fermeture du gouvernement américain",
-          "source": "BBC International",
-          "time": "08h00",
-          "summary": "The Senate advances spending legislation already passed by the House, paving the way for a final vote later on Friday.",
-          "summaryFr": "Le Sénat fait progresser la législation en matière de dépenses déjà adoptée par la Chambre, ouvrant la voie à un vote final plus tard vendredi.",
-          "impact": "Global market & political signal via BBC International",
-          "impactFr": "Signal international majeur via BBC International",
-          "badge": "Société",
-          "id": "fd-2-2026-12-11"
+          "id": "fd-2-2026-12-12"
         }
       ]
     }
