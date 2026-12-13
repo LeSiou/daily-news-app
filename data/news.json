@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
-  "formattedDate": "Samedi 12 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Samedi 12 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-13",
+  "formattedDate": "Dimanche 13 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Dimanche 13 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Ryanair et Jet2 victimes d'une violation de données sur 575 000 passagers",
-    "Politique : Une explosion dans une usine d'explosifs en Serbie fait 11 morts et plus de 1 700 blessés",
-    "Tech & IA : Google a peut-être interrompu son travail avec la startup d'étiquetage des données Mercor"
+    "Économie : La recherche du vol disparu MH370 est de retour – mais le retrouver résoudra-t-il le mystère ?",
+    "Politique : Le bilan de l'explosion en Serbie s'élève à 14 morts et des milliers de personnes sont toujours déplacées",
+    "Tech & IA : Les meilleures applications pour se faire de nouveaux amis dès maintenant"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "titleFr": "Ryanair et Jet2 victimes d'une violation de données sur 575 000 passagers",
+          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+          "titleFr": "La recherche du vol disparu MH370 est de retour – mais le retrouver résoudra-t-il le mystère ?",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-          "summaryFr": "Ryanair a déclaré que la violation de données concernait environ 500 000 passagers, tandis que Jet2 a déclaré que 75 000 clients avaient vu leurs « données personnelles limitées » affectées.",
+          "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+          "summaryFr": "L’avion de Malaysia Airlines a disparu en 2014. Même si l’épave était retrouvée aujourd’hui, cela nous dirait-il quelque chose sur ce qui s’est passé ?",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-12"
+          "id": "eco-1-2026-12-13"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-          "titleFr": "Jensen Huang ne savait pas s'il disposait d'une autorisation de sécurité. Comment est-ce possible ?",
+          "title": "Palace warning over Andrew bankers' North Korea links",
+          "titleFr": "Le palais met en garde contre les liens des banquiers Andrew avec la Corée du Nord",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-          "summaryFr": "Le témoignage du patron de Nvidia devant les législateurs américains a soulevé davantage de questions sur son approche des questions de sécurité nationale.",
+          "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+          "summaryFr": "Le palais a transmis des informations sur les associés commerciaux de l'ex-prince Andrew à un gouvernement étranger.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-12"
+          "id": "eco-2-2026-12-13"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "titleFr": "Une explosion dans une usine d'explosifs en Serbie fait 11 morts et plus de 1 700 blessés",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "titleFr": "Le bilan de l'explosion en Serbie s'élève à 14 morts et des milliers de personnes sont toujours déplacées",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-          "summaryFr": "L'enquête sismologique du pays indique avoir enregistré plus de 10 détonations en 15 minutes dans la région.",
+          "summary": "The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.",
+          "summaryFr": "La cause de l'explosion de Barič, qui a blessé plus de 1 700 personnes, n'est toujours pas claire et les autorités ont mis en garde contre toute spéculation.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-12"
+          "id": "pol-1-2026-12-13"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "titleFr": "\"C'est une catastrophe\": l'explosion instantanée déchire une usine d'explosifs en Serbie",
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "titleFr": "De la fumée s'élève du site de l'explosion en Serbie alors que la cause reste incertaine",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "A number of people are dead and hundreds injured, local officials say.",
-          "summaryFr": "Plusieurs personnes sont mortes et des centaines ont été blessées, selon les autorités locales.",
+          "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+          "summaryFr": "L'explosion a tué 13 personnes et en a blessé près de 1 800 autres, les habitants n'étant toujours pas autorisés à rentrer chez eux.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-12"
+          "id": "pol-2-2026-12-13"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "titleFr": "Google a peut-être interrompu son travail avec la startup d'étiquetage des données Mercor",
+          "title": "The best apps to make new friends right now",
+          "titleFr": "Les meilleures applications pour se faire de nouveaux amis dès maintenant",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-          "summaryFr": "La nouvelle n'a visiblement aucun rapport avec les accusations concernant les activités de Mercor en Chine.",
+          "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+          "summaryFr": "Nous avons compilé une liste d'applications d'amitié, depuis les plateformes de découverte d'amis comme BFF jusqu'à celles axées sur les événements comme Timeleft.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-12"
+          "id": "tech-1-2026-12-13"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-          "titleFr": "Vous avez fini d'être obsédé par Spotify Wrapped ? Rencontrez les imitateurs",
+          "title": "Claude users’ biggest request is AI safety",
+          "titleFr": "La plus grande demande des utilisateurs de Claude est la sécurité de l'IA",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-          "summaryFr": "Une fois que vous avez fini d'être obsédé par Spotify Wrapped 2026 et votre mystérieux jumeau audio, voici d'autres imitateurs à découvrir.",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "summaryFr": "Anthropic a interrogé 490 074 utilisateurs de Claude et Claude Code sur la manière dont l'IA a affecté leur vie et ce qu'ils attendent de l'entreprise.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-12"
+          "id": "tech-2-2026-12-13"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "titleFr": "Une personne tuée dans une « attaque ciblée contre la communauté musulmane » à la mosquée de Milwaukee",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "titleFr": "Les républicains remportent les deux derniers sièges de mi-mandat à la Chambre après le second tour en Louisiane",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-          "summaryFr": "Le suspect de 19 ans, qui a été abattu par un individu armé, portait un gilet pare-balles avec une croix gammée dessus.",
+          "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+          "summaryFr": "Le vote de samedi a été déclenché après qu'aucun candidat n'ait obtenu la majorité lors des élections de mi-mandat de novembre.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-12"
+          "id": "fd-1-2026-12-13"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "What does Israel's new leader mean for the US and Trump?",
-          "titleFr": "Que signifie le nouveau dirigeant israélien pour les États-Unis et Trump ?",
+          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "titleFr": "Le Canada et l'Inde réduiront ou élimineront la plupart des tarifs bilatéraux, déclare Carney",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "With Benjamin Netanyahu out of power, US President Donald Trump faces building a relationship with Israel's new leader. The BBC's Tom Bateman examines what comes next.",
-          "summaryFr": "Avec le départ de Benjamin Netanyahu du pouvoir, le président américain Donald Trump doit établir une relation avec le nouveau dirigeant israélien. Tom Bateman de la BBC examine ce qui va suivre.",
+          "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+          "summaryFr": "Les dirigeants des deux pays affirment avoir conclu avec succès les négociations sur un accord commercial.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-12"
+          "id": "fd-2-2026-12-13"
         }
       ]
     }
