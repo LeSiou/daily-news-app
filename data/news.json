@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "formattedDate": "Dimanche 13 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Dimanche 13 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-15",
+  "formattedDate": "Mardi 15 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Mardi 15 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : La recherche du vol disparu MH370 est de retour – mais le retrouver résoudra-t-il le mystère ?",
-    "Politique : Le bilan de l'explosion en Serbie s'élève à 14 morts et des milliers de personnes sont toujours déplacées",
-    "Tech & IA : Les meilleures applications pour se faire de nouveaux amis dès maintenant"
+    "Économie : Le milliardaire Warren Buffett laisse des millions à ses employés de longue date",
+    "Politique : Poutine dit au G20 que la guerre en Ukraine n'est pas une invasion alors que Burnham l'exhorte à « mettre fin aux tueries maintenant »",
+    "Tech & IA : Kodiak AI fait le grand saut vers le camionnage commercial sans conducteur sur la voie publique"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-          "titleFr": "La recherche du vol disparu MH370 est de retour – mais le retrouver résoudra-t-il le mystère ?",
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "titleFr": "Le milliardaire Warren Buffett laisse des millions à ses employés de longue date",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-          "summaryFr": "L’avion de Malaysia Airlines a disparu en 2014. Même si l’épave était retrouvée aujourd’hui, cela nous dirait-il quelque chose sur ce qui s’est passé ?",
+          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+          "summaryFr": "L'épouse du légendaire philanthrope reçoit 100 millions de dollars et chacun de ses trois enfants héritera de 20 millions de dollars, soit moins de 1 % de sa richesse estimée.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-13"
+          "id": "eco-1-2026-12-15"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Palace warning over Andrew bankers' North Korea links",
-          "titleFr": "Le palais met en garde contre les liens des banquiers Andrew avec la Corée du Nord",
+          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+          "titleFr": "La société d'investissement AJ Bell est la dernière à être touchée par une cyberattaque présumée",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-          "summaryFr": "Le palais a transmis des informations sur les associés commerciaux de l'ex-prince Andrew à un gouvernement étranger.",
+          "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+          "summaryFr": "L'entreprise affirme avoir « identifié un incident de sécurité » et contacter les clients concernés.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-13"
+          "id": "eco-2-2026-12-15"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-          "titleFr": "Le bilan de l'explosion en Serbie s'élève à 14 morts et des milliers de personnes sont toujours déplacées",
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "titleFr": "Poutine dit au G20 que la guerre en Ukraine n'est pas une invasion alors que Burnham l'exhorte à « mettre fin aux tueries maintenant »",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.",
-          "summaryFr": "La cause de l'explosion de Barič, qui a blessé plus de 1 700 personnes, n'est toujours pas claire et les autorités ont mis en garde contre toute spéculation.",
+          "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+          "summaryFr": "S’adressant au rassemblement des dirigeants mondiaux par liaison vidéo, Poutine a également fustigé les sanctions occidentales contre la Russie.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-13"
+          "id": "pol-1-2026-12-15"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-          "titleFr": "De la fumée s'élève du site de l'explosion en Serbie alors que la cause reste incertaine",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "titleFr": "Le tremblement de terre en Chine fait 61 morts alors que les sauveteurs recherchent des survivants par temps glacial",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-          "summaryFr": "L'explosion a tué 13 personnes et en a blessé près de 1 800 autres, les habitants n'étant toujours pas autorisés à rentrer chez eux.",
+          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "summaryFr": "On pense que des dizaines de personnes sont restées coincées lorsque le séisme du Gansu a provoqué l'effondrement de bâtiments et de maisons.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-13"
+          "id": "pol-2-2026-12-15"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "The best apps to make new friends right now",
-          "titleFr": "Les meilleures applications pour se faire de nouveaux amis dès maintenant",
+          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+          "titleFr": "Kodiak AI fait le grand saut vers le camionnage commercial sans conducteur sur la voie publique",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-          "summaryFr": "Nous avons compilé une liste d'applications d'amitié, depuis les plateformes de découverte d'amis comme BFF jusqu'à celles axées sur les événements comme Timeleft.",
+          "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+          "summaryFr": "Une grosse plate-forme sans conducteur transporte quotidiennement des marchandises pour Ikea sur un tronçon d'autoroute au Texas, sans opérateur de sécurité humaine au volant.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-13"
+          "id": "tech-1-2026-12-15"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Claude users’ biggest request is AI safety",
-          "titleFr": "La plus grande demande des utilisateurs de Claude est la sécurité de l'IA",
+          "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+          "titleFr": "Perplexity est valorisé à 35 milliards de dollars avec la participation de Nvidia",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-          "summaryFr": "Anthropic a interrogé 490 074 utilisateurs de Claude et Claude Code sur la manière dont l'IA a affecté leur vie et ce qu'ils attendent de l'entreprise.",
+          "summary": "Perplexity's pivot to enterprise AI is working.",
+          "summaryFr": "Le pivot de Perplexity vers l'IA d'entreprise fonctionne.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-13"
+          "id": "tech-2-2026-12-15"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-          "titleFr": "Les républicains remportent les deux derniers sièges de mi-mandat à la Chambre après le second tour en Louisiane",
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "titleFr": "Le patron d'Anthropic dit \"nous ne savons pas comment\" fonctionnent les modèles d'IA",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-          "summaryFr": "Le vote de samedi a été déclenché après qu'aucun candidat n'ait obtenu la majorité lors des élections de mi-mandat de novembre.",
+          "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+          "summaryFr": "\"Cela ressemble un peu plus à faire pousser une plante qu'à concevoir un pont\", a déclaré Amodei à CBS, partenaire américain de la BBC.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-13"
+          "id": "fd-1-2026-12-15"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-          "titleFr": "Le Canada et l'Inde réduiront ou élimineront la plupart des tarifs bilatéraux, déclare Carney",
+          "title": "Why even AI's creators don't fully understand it",
+          "titleFr": "Pourquoi même les créateurs de l'IA ne la comprennent pas complètement",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-          "summaryFr": "Les dirigeants des deux pays affirment avoir conclu avec succès les négociations sur un accord commercial.",
+          "summary": "Anthropic CEO Dario Amodei said he doesn't fully understand how AI models work. The BBC's Chris Vallance explains why even their creators don't always know how AI makes decisions.",
+          "summaryFr": "Le PDG d'Anthropic, Dario Amodei, a déclaré qu'il ne comprenait pas entièrement le fonctionnement des modèles d'IA. Chris Vallance de la BBC explique pourquoi même leurs créateurs ne savent pas toujours comment l'IA prend des décisions.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-13"
+          "id": "fd-2-2026-12-15"
         }
       ]
     }
