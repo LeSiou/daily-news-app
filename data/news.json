@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
-  "formattedDate": "Mardi 15 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Mardi 15 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-16",
+  "formattedDate": "Mercredi 16 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Mercredi 16 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Le milliardaire Warren Buffett laisse des millions à ses employés de longue date",
-    "Politique : Poutine dit au G20 que la guerre en Ukraine n'est pas une invasion alors que Burnham l'exhorte à « mettre fin aux tueries maintenant »",
-    "Tech & IA : Kodiak AI fait le grand saut vers le camionnage commercial sans conducteur sur la voie publique"
+    "Économie : Tesco plans grocery deliveries by drone",
+    "Politique : Russia and Ukraine begin largest prisoner exchange of the war",
+    "Tech & IA : Three former Sequoia investors raise $335M to make 20 bets on Indian founders"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "titleFr": "Le milliardaire Warren Buffett laisse des millions à ses employés de longue date",
+          "title": "Tesco plans grocery deliveries by drone",
+          "titleFr": "Tesco plans grocery deliveries by drone",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-          "summaryFr": "L'épouse du légendaire philanthrope reçoit 100 millions de dollars et chacun de ses trois enfants héritera de 20 millions de dollars, soit moins de 1 % de sa richesse estimée.",
+          "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+          "summaryFr": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-15"
+          "id": "eco-1-2026-12-16"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-          "titleFr": "La société d'investissement AJ Bell est la dernière à être touchée par une cyberattaque présumée",
+          "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+          "titleFr": "Sainsbury's hit by data breach as spate of cyber incidents continues",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-          "summaryFr": "L'entreprise affirme avoir « identifié un incident de sécurité » et contacter les clients concernés.",
+          "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+          "summaryFr": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-15"
+          "id": "eco-2-2026-12-16"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-          "titleFr": "Poutine dit au G20 que la guerre en Ukraine n'est pas une invasion alors que Burnham l'exhorte à « mettre fin aux tueries maintenant »",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "titleFr": "Russia and Ukraine begin largest prisoner exchange of the war",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-          "summaryFr": "S’adressant au rassemblement des dirigeants mondiaux par liaison vidéo, Poutine a également fustigé les sanctions occidentales contre la Russie.",
+          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "summaryFr": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-15"
+          "id": "pol-1-2026-12-16"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "titleFr": "Le tremblement de terre en Chine fait 61 morts alors que les sauveteurs recherchent des survivants par temps glacial",
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "titleFr": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-          "summaryFr": "On pense que des dizaines de personnes sont restées coincées lorsque le séisme du Gansu a provoqué l'effondrement de bâtiments et de maisons.",
+          "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+          "summaryFr": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-15"
+          "id": "pol-2-2026-12-16"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-          "titleFr": "Kodiak AI fait le grand saut vers le camionnage commercial sans conducteur sur la voie publique",
+          "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+          "titleFr": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
-          "summaryFr": "Une grosse plate-forme sans conducteur transporte quotidiennement des marchandises pour Ikea sur un tronçon d'autoroute au Texas, sans opérateur de sécurité humaine au volant.",
+          "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+          "summaryFr": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-15"
+          "id": "tech-1-2026-12-16"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-          "titleFr": "Perplexity est valorisé à 35 milliards de dollars avec la participation de Nvidia",
+          "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+          "titleFr": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Perplexity's pivot to enterprise AI is working.",
-          "summaryFr": "Le pivot de Perplexity vers l'IA d'entreprise fonctionne.",
+          "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+          "summaryFr": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-15"
+          "id": "tech-2-2026-12-16"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Anthropic boss says 'we don't know how' AI models work",
-          "titleFr": "Le patron d'Anthropic dit \"nous ne savons pas comment\" fonctionnent les modèles d'IA",
+          "title": "US immigration agent charged with murder over Alex Pretti shooting",
+          "titleFr": "US immigration agent charged with murder over Alex Pretti shooting",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-          "summaryFr": "\"Cela ressemble un peu plus à faire pousser une plante qu'à concevoir un pont\", a déclaré Amodei à CBS, partenaire américain de la BBC.",
+          "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+          "summaryFr": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-15"
+          "id": "fd-1-2026-12-16"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Why even AI's creators don't fully understand it",
-          "titleFr": "Pourquoi même les créateurs de l'IA ne la comprennent pas complètement",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "titleFr": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Anthropic CEO Dario Amodei said he doesn't fully understand how AI models work. The BBC's Chris Vallance explains why even their creators don't always know how AI makes decisions.",
-          "summaryFr": "Le PDG d'Anthropic, Dario Amodei, a déclaré qu'il ne comprenait pas entièrement le fonctionnement des modèles d'IA. Chris Vallance de la BBC explique pourquoi même leurs créateurs ne savent pas toujours comment l'IA prend des décisions.",
+          "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+          "summaryFr": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-15"
+          "id": "fd-2-2026-12-16"
         }
       ]
     }
