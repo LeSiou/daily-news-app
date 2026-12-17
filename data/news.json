@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
-  "formattedDate": "Mercredi 16 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Mercredi 16 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-17",
+  "formattedDate": "Jeudi 17 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Jeudi 17 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Le taux d’inflation au Royaume-Uni reste stable alors que le carburant moins cher compense la hausse des coûts alimentaires",
-    "Politique : Trump clôt le sommet du G20 en disant que Poutine veut un accord, mais pas Zelensky",
-    "Tech & IA : Des pirates nord-coréens ont volé un montant record de 7,4 milliards de dollars en cryptomonnaie en 2026"
+    "Économie : Poundland sauvé grâce à un accord de dernière minute qui permettra de sauver plus de 10 000 emplois",
+    "Politique : Trump oppose son veto à Epstein qui dépose le projet de loi quelques minutes avant la date limite",
+    "Tech & IA : Comment Higgsfield a bâti une entreprise à croissance rapide autour de la vidéo IA"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-          "titleFr": "Le taux d’inflation au Royaume-Uni reste stable alors que le carburant moins cher compense la hausse des coûts alimentaires",
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "titleFr": "Poundland sauvé grâce à un accord de dernière minute qui permettra de sauver plus de 10 000 emplois",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-          "summaryFr": "La baisse des prix du diesel et de l'essence a contribué à compenser la hausse de l'inflation dans l'alimentation et l'habillement, a déclaré l'Office national des statistiques.",
+          "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+          "summaryFr": "L'accord intervient après des semaines d'incertitude pour le détaillant discount, qui compte environ 600 magasins au Royaume-Uni et en Irlande.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-16"
+          "id": "eco-1-2026-12-17"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "What is happening to UK prices?",
-          "titleFr": "Qu’arrive-t-il aux prix au Royaume-Uni ?",
+          "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+          "titleFr": "Ma prévision de pension de 83 £ par an a été un choc : il n'est jamais trop tard pour commencer à épargner.",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-          "summaryFr": "L'inflation au Royaume-Uni a augmenté en septembre, poussée par la hausse des prix de l'essence et du diesel.",
+          "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+          "summaryFr": "La BBC entend des témoignages de femmes qui « rattrapent leur retard en matière de retraite », commençant à cotiser ou à augmenter leurs cotisations plus tard dans la vie.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-16"
+          "id": "eco-2-2026-12-17"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "titleFr": "Trump clôt le sommet du G20 en disant que Poutine veut un accord, mais pas Zelensky",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "titleFr": "Trump oppose son veto à Epstein qui dépose le projet de loi quelques minutes avant la date limite",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-          "summaryFr": "À la fin de l’événement de deux jours, l’Ukraine a dominé les discussions, mais peu de progrès ont été réalisés en matière de réglementation de l’IA.",
+          "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+          "summaryFr": "Le projet de loi, qui exige la publication de davantage de documents, pourrait encore devenir loi si le Congrès vote pour annuler le veto.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-16"
+          "id": "pol-1-2026-12-17"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "G20 exposes rifts between Trump and allies on Russia",
-          "titleFr": "Le G20 révèle les divergences entre Trump et ses alliés sur la Russie",
+          "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+          "titleFr": "Que contient le nouveau projet de loi Epstein et pourquoi Trump essaie-t-il de le bloquer ?",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-          "summaryFr": "Sarah Smith de la BBC met en lumière les moments clés du sommet et les désaccords qui ont fait surface entre les États-Unis et leurs partenaires les plus proches.",
+          "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+          "summaryFr": "Les législateurs américains se battent pour exiger la publication de davantage de dossiers liés à Epstein, le défunt délinquant sexuel condamné.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-16"
+          "id": "pol-2-2026-12-17"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
-          "titleFr": "Des pirates nord-coréens ont volé un montant record de 7,4 milliards de dollars en cryptomonnaie en 2026",
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "titleFr": "Comment Higgsfield a bâti une entreprise à croissance rapide autour de la vidéo IA",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "That can fund a lot of nuclear weapons.",
-          "summaryFr": "Cela peut financer de nombreuses armes nucléaires.",
+          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+          "summaryFr": "Le co-fondateur de Higgsfield explique ce qui alimente la croissance rapide de la startup de vidéo IA et comment elle vise à garder une longueur d’avance sur ses concurrents.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-16"
+          "id": "tech-1-2026-12-17"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-          "titleFr": "La valorisation de Ramp a presque doublé en six mois avec une augmentation de 3 milliards de dollars",
+          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "titleFr": "Le Vision Pro d’Apple « ressemble à un produit mort » pour son propre personnel de vente au détail",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-          "summaryFr": "Ramp lève 3 milliards de dollars pour une valorisation de 78 milliards de dollars, sa troisième levée de fonds cette année, pour étendre sa plateforme d'opérations financières et sa suite croissante d'outils d'IA.",
+          "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+          "summaryFr": "Seuls 3 des 269 magasins Apple prennent encore la peine de proposer le Vision Pro.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-16"
+          "id": "tech-2-2026-12-17"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "titleFr": "Trump clôt le sommet du G20 en disant que Poutine veut un accord, mais pas Zelensky",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "titleFr": "Trump oppose son veto à Epstein qui dépose le projet de loi quelques minutes avant la date limite",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-          "summaryFr": "À la fin de l’événement de deux jours, l’Ukraine a dominé les discussions, mais peu de progrès ont été réalisés en matière de réglementation de l’IA.",
+          "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+          "summaryFr": "Le projet de loi, qui exige la publication de davantage de documents, pourrait encore devenir loi si le Congrès vote pour annuler le veto.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-16"
+          "id": "fd-1-2026-12-17"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Divisions over Ukraine overshadow Trump's G20 summit",
-          "titleFr": "Les divisions sur l'Ukraine éclipsent le sommet du G20 de Trump",
+          "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+          "titleFr": "À regarder : Le moment où Epstein dépose son veto survient quelques minutes avant la date limite",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.",
-          "summaryFr": "Au lieu de la croissance économique mondiale, le G20 de Trump à Miami a été largement marqué par les divisions sur la guerre russe en Ukraine, écrit Sarah Smith, rédactrice en chef de la BBC pour l'Amérique du Nord.",
+          "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+          "summaryFr": "Le veto a été annoncé 20 minutes avant que le projet de loi ne devienne loi mercredi dans une lettre du président qui a été lue à la Chambre des représentants pendant dix minutes.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-16"
+          "id": "fd-2-2026-12-17"
         }
       ]
     }
