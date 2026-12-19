@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "formattedDate": "Vendredi 18 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Vendredi 18 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-19",
+  "formattedDate": "Samedi 19 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Samedi 19 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Le flot de ventes de consoles pour GTA 6 stimule l'activité de vente au détail au Royaume-Uni",
-    "Politique : Trump dit qu'il n'a \"rien à cacher\" après que le Congrès ait annulé le veto d'Epstein",
-    "Tech & IA : Thinking Machines lance son modèle d'IA en temps réel en avant-première limitée"
+    "Économie : Un cartel d'entreprises de construction facture trop cher les écoles et les hôpitaux, selon le régulateur",
+    "Politique : Luigi Mangione condamné à plus de 35 ans de prison pour le meurtre du PDG du secteur de la santé",
+    "Tech & IA : Les leaders de la cybersécurité ne vont pas bien"
   ],
   "categories": [
     {
@@ -17,8 +17,22 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Flood of console sales for GTA 6 drives up UK retail activity",
-          "titleFr": "Le flot de ventes de consoles pour GTA 6 stimule l'activité de vente au détail au Royaume-Uni",
+          "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+          "titleFr": "Un cartel d'entreprises de construction facture trop cher les écoles et les hôpitaux, selon le régulateur",
+          "source": "BBC Business",
+          "time": "08h00",
+          "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+          "summaryFr": "Un cartel illégal dans le secteur de la construction a truqué les offres pour des projets publics, a découvert l'Autorité de la concurrence et des marchés.",
+          "impact": "Global market & political signal via BBC Business",
+          "impactFr": "Signal international majeur via BBC Business",
+          "badge": "Économie",
+          "id": "eco-1-2026-12-19"
+        },
+        {
+          "isInternational": true,
+          "language": "en",
+          "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+          "titleFr": "L'énorme demande pour Grand Theft Auto VI fait grimper les ventes en magasin",
           "source": "BBC Business",
           "time": "08h00",
           "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
@@ -26,21 +40,7 @@
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-18"
-        },
-        {
-          "isInternational": true,
-          "language": "en",
-          "title": "Why some cyclists run red lights - and what could stop them",
-          "titleFr": "Pourquoi certains cyclistes grillent des feux rouges – et qu'est-ce qui pourrait les arrêter",
-          "source": "BBC Business",
-          "time": "08h00",
-          "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-          "summaryFr": "Ce que les données probantes nous disent sur la meilleure façon d’y faire face – y compris le rôle potentiel des sciences du comportement.",
-          "impact": "Global market & political signal via BBC Business",
-          "impactFr": "Signal international majeur via BBC Business",
-          "badge": "Économie",
-          "id": "eco-2-2026-12-18"
+          "id": "eco-2-2026-12-19"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "titleFr": "Trump dit qu'il n'a \"rien à cacher\" après que le Congrès ait annulé le veto d'Epstein",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "titleFr": "Luigi Mangione condamné à plus de 35 ans de prison pour le meurtre du PDG du secteur de la santé",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-          "summaryFr": "Les rares reproches adressés à Trump sont intervenus quelques heures après qu'il ait opposé son veto au projet de loi, arguant qu'il mettait en danger la vie privée des victimes et ouvrait les responsables à des « attaques » juridiques.",
+          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+          "summaryFr": "Avant le prononcé de la sentence, la famille de Brian Thompson a offert un témoignage en larmes et Mangione a présenté des excuses détaillées pour le meurtre ciblé.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-18"
+          "id": "pol-1-2026-12-19"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-          "titleFr": "Des ressources antiterroristes supplémentaires n'auraient pas pu empêcher l'attaque de Bondi, selon une enquête sur l'antisémitisme",
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "titleFr": "Première chinoise de Dune : troisième partie annulée",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-          "summaryFr": "La commission royale a été créée après que deux hommes armés ont tué 15 personnes lors d'une fête juive en décembre dernier.",
+          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+          "summaryFr": "Les cinémas de plusieurs villes chinoises ont également suspendu les projections en avance.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-18"
+          "id": "pol-2-2026-12-19"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Thinking Machines launches its real-time AI model in limited preview",
-          "titleFr": "Thinking Machines lance son modèle d'IA en temps réel en avant-première limitée",
+          "title": "Cybersecurity leaders are not alright",
+          "titleFr": "Les leaders de la cybersécurité ne vont pas bien",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-          "summaryFr": "Après une année mouvementée, les Thinking Machines de Murati ont apporté une petite mais réelle victoire : le modèle d'IA en temps réel qui, selon eux, allait arriver.",
+          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+          "summaryFr": "Une augmentation massive des cyberattaques basées sur l’IA a alerté, alarmé et effrayé les RSSI quant à leur capacité à se défendre contre les cybercriminels et les attaquants gouvernementaux. Certains pensent que le pire est à venir.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-18"
+          "id": "tech-1-2026-12-19"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "titleFr": "Les ambitions technologiques de l’Inde se heurtent à l’appétit pour le risque de ses sociétés de capital-risque",
+          "title": "What Colossal didn’t say about its dire wolves",
+          "titleFr": "Ce que Colossal n’a pas dit à propos de ses terribles loups",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-          "summaryFr": "Les difficultés de Copperhead en matière de collecte de fonds surviennent alors que le nombre de startups indiennes de technologie profonde obtenant leur premier investissement a chuté de 53 % en 2026.",
+          "summary": "The dire wolf story is coming apart.",
+          "summaryFr": "L’histoire du terrible loup est en train de s’effondrer.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-18"
+          "id": "tech-2-2026-12-19"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "titleFr": "Trump dit qu'il n'a \"rien à cacher\" après que le Congrès ait annulé le veto d'Epstein",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "titleFr": "Luigi Mangione condamné à plus de 35 ans de prison pour le meurtre du PDG du secteur de la santé",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-          "summaryFr": "Les rares reproches adressés à Trump sont intervenus quelques heures après qu'il ait opposé son veto au projet de loi, arguant qu'il mettait en danger la vie privée des victimes et ouvrait les responsables à des « attaques » juridiques.",
+          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+          "summaryFr": "Avant le prononcé de la sentence, la famille de Brian Thompson a offert un témoignage en larmes et Mangione a présenté des excuses détaillées pour le meurtre ciblé.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-18"
+          "id": "fd-1-2026-12-19"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-          "titleFr": "Analyse : la loyauté des républicains envers Trump au Congrès s'effondre soudainement",
+          "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+          "titleFr": "\"Un enfant gâté narcissique\" - La famille en larmes de Brian Thompson s'adresse à Mangione au tribunal",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-          "summaryFr": "Entre une réprimande féroce sur un projet de loi d'Epstein et le grillage de son secrétaire au Commerce pendant des heures, Trump a eu un aperçu de ce à quoi ressemblera un Congrès contradictoire le mois prochain, écrit Anthony Zurcher de la BBC.",
+          "summary": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday.",
+          "summaryFr": "La famille du PDG, tué à New York en 2024, a fait des déclarations émouvantes lors d’une audience vendredi.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-18"
+          "id": "fd-2-2026-12-19"
         }
       ]
     }
