@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19",
-  "formattedDate": "Samedi 19 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Samedi 19 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-20",
+  "formattedDate": "Dimanche 20 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Dimanche 20 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Un cartel d'entreprises de construction facture trop cher les écoles et les hôpitaux, selon le régulateur",
-    "Politique : Luigi Mangione condamné à plus de 35 ans de prison pour le meurtre du PDG du secteur de la santé",
-    "Tech & IA : Les leaders de la cybersécurité ne vont pas bien"
+    "Économie : J'ai demandé à un robot IA de passer mes appels téléphoniques. Voici ce qui s'est passé",
+    "Politique : Eisenkot affirme que le gouvernement « ne se rendra pas » alors que les manifestations en Israël deviennent violentes",
+    "Tech & IA : Le veto de Kathy Hochul semble être une bonne nouvelle pour l’interdiction des prix de la surveillance à New York"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-          "titleFr": "Un cartel d'entreprises de construction facture trop cher les écoles et les hôpitaux, selon le régulateur",
+          "title": "I asked an AI bot to make my phone calls. Here's what happened",
+          "titleFr": "J'ai demandé à un robot IA de passer mes appels téléphoniques. Voici ce qui s'est passé",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-          "summaryFr": "Un cartel illégal dans le secteur de la construction a truqué les offres pour des projets publics, a découvert l'Autorité de la concurrence et des marchés.",
+          "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "summaryFr": "Les robots IA passent des appels téléphoniques au nom de millions d’humains – mais il y a un avertissement.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-19"
+          "id": "eco-1-2026-12-20"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-          "titleFr": "L'énorme demande pour Grand Theft Auto VI fait grimper les ventes en magasin",
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "titleFr": "L'Iran interdit la vente de GTA 6 pour violence et nudité",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-          "summaryFr": "Les remises du Black Friday ont également contribué à stimuler la demande, et les volumes de ventes ont augmenté de 0,3 % en novembre par rapport au mois précédent.",
+          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+          "summaryFr": "L'organisme de réglementation des jeux du pays affirme qu'il présente également des « relations non conventionnelles » inappropriées pour les enfants.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-19"
+          "id": "eco-2-2026-12-20"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "titleFr": "Luigi Mangione condamné à plus de 35 ans de prison pour le meurtre du PDG du secteur de la santé",
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "titleFr": "Eisenkot affirme que le gouvernement « ne se rendra pas » alors que les manifestations en Israël deviennent violentes",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-          "summaryFr": "Avant le prononcé de la sentence, la famille de Brian Thompson a offert un témoignage en larmes et Mangione a présenté des excuses détaillées pour le meurtre ciblé.",
+          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "summaryFr": "Des milliers de personnes sont descendues dans les rues de Tel Aviv suite aux appels de l’ancien Premier ministre Benjamin Netanyahu.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-19"
+          "id": "pol-1-2026-12-20"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Chinese premiere of Dune: Part Three cancelled",
-          "titleFr": "Première chinoise de Dune : troisième partie annulée",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "titleFr": "La Serbie demande l'aide internationale pour enquêter sur l'explosion d'une usine",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-          "summaryFr": "Les cinémas de plusieurs villes chinoises ont également suspendu les projections en avance.",
+          "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+          "summaryFr": "La Serbie affirme qu'elle n'exclut aucune cause pour l'explosion qui a tué 16 personnes, tandis que les responsables américains accuseraient les espions russes.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-19"
+          "id": "pol-2-2026-12-20"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Cybersecurity leaders are not alright",
-          "titleFr": "Les leaders de la cybersécurité ne vont pas bien",
+          "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+          "titleFr": "Le veto de Kathy Hochul semble être une bonne nouvelle pour l’interdiction des prix de la surveillance à New York",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-          "summaryFr": "Une augmentation massive des cyberattaques basées sur l’IA a alerté, alarmé et effrayé les RSSI quant à leur capacité à se défendre contre les cybercriminels et les attaquants gouvernementaux. Certains pensent que le pire est à venir.",
+          "summary": "NYC passed a separate ban on December 12.",
+          "summaryFr": "New York a adopté une interdiction distincte le 12 décembre.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-19"
+          "id": "tech-1-2026-12-20"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "What Colossal didn’t say about its dire wolves",
-          "titleFr": "Ce que Colossal n’a pas dit à propos de ses terribles loups",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "titleFr": "Un lanceur d’alerte de la FAA affirme que le déploiement de l’IA laisse les contrôleurs aériens « confus et frustrés »",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "The dire wolf story is coming apart.",
-          "summaryFr": "L’histoire du terrible loup est en train de s’effondrer.",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "summaryFr": "Un contrôleur aérien de la Federal Aviation Administration a déclaré que « l’intégration précipitée » d’un outil d’IA appelé système SMART avait laissé ses collègues « confus et frustrés ».",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-19"
+          "id": "tech-2-2026-12-20"
         }
       ]
     },
@@ -125,6 +125,20 @@
         {
           "isInternational": true,
           "language": "en",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "titleFr": "Un haut démocrate « indigné » par le projet américain d'expédier 6 milliards de dollars d'armes à Israël",
+          "source": "BBC International",
+          "time": "08h00",
+          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+          "summaryFr": "Le Département d’État américain annonce qu’il vendra pour 7,8 milliards de dollars (6,1 milliards de livres sterling) d’armes à quatre alliés.",
+          "impact": "Global market & political signal via BBC International",
+          "impactFr": "Signal international majeur via BBC International",
+          "badge": "Société",
+          "id": "fd-1-2026-12-20"
+        },
+        {
+          "isInternational": true,
+          "language": "en",
           "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
           "titleFr": "Luigi Mangione condamné à plus de 35 ans de prison pour le meurtre du PDG du secteur de la santé",
           "source": "BBC International",
@@ -134,21 +148,7 @@
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-19"
-        },
-        {
-          "isInternational": true,
-          "language": "en",
-          "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
-          "titleFr": "\"Un enfant gâté narcissique\" - La famille en larmes de Brian Thompson s'adresse à Mangione au tribunal",
-          "source": "BBC International",
-          "time": "08h00",
-          "summary": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday.",
-          "summaryFr": "La famille du PDG, tué à New York en 2024, a fait des déclarations émouvantes lors d’une audience vendredi.",
-          "impact": "Global market & political signal via BBC International",
-          "impactFr": "Signal international majeur via BBC International",
-          "badge": "Société",
-          "id": "fd-2-2026-12-19"
+          "id": "fd-2-2026-12-20"
         }
       ]
     }
