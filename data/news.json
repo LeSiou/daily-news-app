@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-20",
-  "formattedDate": "Dimanche 20 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Dimanche 20 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-21",
+  "formattedDate": "Lundi 21 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Lundi 21 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : J'ai demandé à un robot IA de passer mes appels téléphoniques. Voici ce qui s'est passé",
-    "Politique : Eisenkot affirme que le gouvernement « ne se rendra pas » alors que les manifestations en Israël deviennent violentes",
-    "Tech & IA : Le veto de Kathy Hochul semble être une bonne nouvelle pour l’interdiction des prix de la surveillance à New York"
+    "Économie : La Chine menace de « mesures » contre les lois américaines visant à restreindre les exportations de puces IA",
+    "Politique : La Chine menace de « mesures » contre les lois américaines visant à restreindre les exportations de puces IA",
+    "Tech & IA : En Inde, les applications d’astrologie ont dépassé les applications de rencontres, grâce à l’IA"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "I asked an AI bot to make my phone calls. Here's what happened",
-          "titleFr": "J'ai demandé à un robot IA de passer mes appels téléphoniques. Voici ce qui s'est passé",
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "titleFr": "La Chine menace de « mesures » contre les lois américaines visant à restreindre les exportations de puces IA",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-          "summaryFr": "Les robots IA passent des appels téléphoniques au nom de millions d’humains – mais il y a un avertissement.",
+          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "summaryFr": "Cela survient après que Jensen Huang de Nvidia ait été interrogé par le Congrès pour savoir s'il savait que des puces étaient introduites clandestinement en Chine.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-20"
+          "id": "eco-1-2026-12-21"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Iran bans sale of GTA 6 over violence and nudity",
-          "titleFr": "L'Iran interdit la vente de GTA 6 pour violence et nudité",
+          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+          "titleFr": "Conservez les étiquettes et vendez-les immédiatement : comment gagner de l'argent avec des cadeaux de Noël dont vous ne voulez plus",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-          "summaryFr": "L'organisme de réglementation des jeux du pays affirme qu'il présente également des « relations non conventionnelles » inappropriées pour les enfants.",
+          "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+          "summaryFr": "Qu'il s'agisse de conserver les étiquettes intactes ou d'éviter les escrocs en ligne, les experts partagent leurs conseils.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-20"
+          "id": "eco-2-2026-12-21"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "titleFr": "Eisenkot affirme que le gouvernement « ne se rendra pas » alors que les manifestations en Israël deviennent violentes",
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "titleFr": "La Chine menace de « mesures » contre les lois américaines visant à restreindre les exportations de puces IA",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-          "summaryFr": "Des milliers de personnes sont descendues dans les rues de Tel Aviv suite aux appels de l’ancien Premier ministre Benjamin Netanyahu.",
+          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "summaryFr": "Cela survient après que Jensen Huang de Nvidia ait été interrogé par le Congrès pour savoir s'il savait que des puces étaient introduites clandestinement en Chine.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-20"
+          "id": "pol-1-2026-12-21"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "titleFr": "La Serbie demande l'aide internationale pour enquêter sur l'explosion d'une usine",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "titleFr": "Le chanteur des Four Seasons Frankie Valli est décédé à l'âge de 92 ans",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-          "summaryFr": "La Serbie affirme qu'elle n'exclut aucune cause pour l'explosion qui a tué 16 personnes, tandis que les responsables américains accuseraient les espions russes.",
+          "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+          "summaryFr": "Le chanteur américain est devenu célèbre dans les années 60 et 70 et était connu pour des tubes tels que Oh What a Night et Can't Take My Eyes Off You.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-20"
+          "id": "pol-2-2026-12-21"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-          "titleFr": "Le veto de Kathy Hochul semble être une bonne nouvelle pour l’interdiction des prix de la surveillance à New York",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "titleFr": "En Inde, les applications d’astrologie ont dépassé les applications de rencontres, grâce à l’IA",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "NYC passed a separate ban on December 12.",
-          "summaryFr": "New York a adopté une interdiction distincte le 12 décembre.",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "summaryFr": "Les téléchargements d’applications d’astrologie en Inde ont augmenté de plus de 100 % sur un an entre janvier et novembre, tandis que les téléchargements d’applications de rencontres ont chuté de 15 %.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-20"
+          "id": "tech-1-2026-12-21"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "titleFr": "Un lanceur d’alerte de la FAA affirme que le déploiement de l’IA laisse les contrôleurs aériens « confus et frustrés »",
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "titleFr": "Le réalisateur de \"Dune\" déclare \"qu'il n'y a pas d'IA dans le film\"",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-          "summaryFr": "Un contrôleur aérien de la Federal Aviation Administration a déclaré que « l’intégration précipitée » d’un outil d’IA appelé système SMART avait laissé ses collègues « confus et frustrés ».",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "summaryFr": "\"Si cela remplace la créativité humaine, alors il y a un problème.\"",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-20"
+          "id": "tech-2-2026-12-21"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "titleFr": "Un haut démocrate « indigné » par le projet américain d'expédier 6 milliards de dollars d'armes à Israël",
+          "title": "Four Seasons frontman Frankie Valli dies aged 92",
+          "titleFr": "Frankie Valli, leader des Four Seasons, est décédé à l'âge de 92 ans.",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-          "summaryFr": "Le Département d’État américain annonce qu’il vendra pour 7,8 milliards de dollars (6,1 milliards de livres sterling) d’armes à quatre alliés.",
+          "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+          "summaryFr": "Le chanteur américain est devenu célèbre dans les années 60 et 70 et était connu pour des tubes tels que Oh What a Night et Can't Take My Eyes Off You.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-20"
+          "id": "fd-1-2026-12-21"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "titleFr": "Luigi Mangione condamné à plus de 35 ans de prison pour le meurtre du PDG du secteur de la santé",
+          "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+          "titleFr": "Frankie Valli : la star du fausset des Four Seasons qui a atteint le sommet",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-          "summaryFr": "Avant le prononcé de la sentence, la famille de Brian Thompson a offert un témoignage en larmes et Mangione a présenté des excuses détaillées pour le meurtre ciblé.",
+          "summary": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
+          "summaryFr": "La star de Four Seasons a également connu une carrière solo réussie avec des succès tels que Grease et My Eyes Adored You.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-20"
+          "id": "fd-2-2026-12-21"
         }
       ]
     }
