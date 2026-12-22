@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-21",
-  "formattedDate": "Lundi 21 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Lundi 21 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-22",
+  "formattedDate": "Mardi 22 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Mardi 22 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : La Chine menace de « mesures » contre les lois américaines visant à restreindre les exportations de puces IA",
-    "Politique : La Chine menace de « mesures » contre les lois américaines visant à restreindre les exportations de puces IA",
-    "Tech & IA : En Inde, les applications d’astrologie ont dépassé les applications de rencontres, grâce à l’IA"
+    "Économie : Le gouvernement britannique emprunte moins que prévu en novembre",
+    "Politique : Le bilan de l'explosion en Serbie s'élève à 20 morts alors que la Russie nie toute implication",
+    "Tech & IA : Le PDG de Microsoft accuse les laboratoires d'IA d'avoir créé une crise de cybersécurité, puis d'en tirer profit"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-          "titleFr": "La Chine menace de « mesures » contre les lois américaines visant à restreindre les exportations de puces IA",
+          "title": "UK government borrows less than expected in November",
+          "titleFr": "Le gouvernement britannique emprunte moins que prévu en novembre",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-          "summaryFr": "Cela survient après que Jensen Huang de Nvidia ait été interrogé par le Congrès pour savoir s'il savait que des puces étaient introduites clandestinement en Chine.",
+          "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+          "summaryFr": "Les données officielles montrent que le gouvernement a emprunté 8,7 milliards de livres sterling le mois dernier, tandis que la croissance économique a été révisée à la baisse.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-21"
+          "id": "eco-1-2026-12-22"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-          "titleFr": "Conservez les étiquettes et vendez-les immédiatement : comment gagner de l'argent avec des cadeaux de Noël dont vous ne voulez plus",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "titleFr": "Le Congrès américain adopte des restrictions à l'exportation de puces IA à la suite du scandale Nvidia",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-          "summaryFr": "Qu'il s'agisse de conserver les étiquettes intactes ou d'éviter les escrocs en ligne, les experts partagent leurs conseils.",
+          "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+          "summaryFr": "La Chine et la Commission européenne ont critiqué le projet de loi, le ministère du Commerce de Pékin ayant prévenu qu'il prendrait des contre-mesures si les États-Unis allaient de l'avant.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-21"
+          "id": "eco-2-2026-12-22"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-          "titleFr": "La Chine menace de « mesures » contre les lois américaines visant à restreindre les exportations de puces IA",
+          "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+          "titleFr": "Le bilan de l'explosion en Serbie s'élève à 20 morts alors que la Russie nie toute implication",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-          "summaryFr": "Cela survient après que Jensen Huang de Nvidia ait été interrogé par le Congrès pour savoir s'il savait que des puces étaient introduites clandestinement en Chine.",
+          "summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+          "summaryFr": "Les autorités serbes n’ont pas exclu la possibilité d’un sabotage et la Russie a nié avec véhémence un rapport américain selon lequel elle aurait été impliquée.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-21"
+          "id": "pol-1-2026-12-22"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Four Seasons singer Frankie Valli dies aged 92",
-          "titleFr": "Le chanteur des Four Seasons Frankie Valli est décédé à l'âge de 92 ans",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "titleFr": "Le Congrès américain adopte des restrictions à l'exportation de puces IA à la suite du scandale Nvidia",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-          "summaryFr": "Le chanteur américain est devenu célèbre dans les années 60 et 70 et était connu pour des tubes tels que Oh What a Night et Can't Take My Eyes Off You.",
+          "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+          "summaryFr": "La Chine et la Commission européenne ont critiqué le projet de loi, le ministère du Commerce de Pékin ayant prévenu qu'il prendrait des contre-mesures si les États-Unis allaient de l'avant.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-21"
+          "id": "pol-2-2026-12-22"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-          "titleFr": "En Inde, les applications d’astrologie ont dépassé les applications de rencontres, grâce à l’IA",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "titleFr": "Le PDG de Microsoft accuse les laboratoires d'IA d'avoir créé une crise de cybersécurité, puis d'en tirer profit",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-          "summaryFr": "Les téléchargements d’applications d’astrologie en Inde ont augmenté de plus de 100 % sur un an entre janvier et novembre, tandis que les téléchargements d’applications de rencontres ont chuté de 15 %.",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "summaryFr": "Dans un essai publié dimanche sur son blog personnel, Satya Nadella a réprimandé les laboratoires d’IA, non seulement pour avoir créé cette situation, mais aussi pour avoir profité des crises qu’ils ont eux-mêmes provoquées.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-21"
+          "id": "tech-1-2026-12-22"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "‘Dune’ director says ‘there’s no AI in the film’",
-          "titleFr": "Le réalisateur de \"Dune\" déclare \"qu'il n'y a pas d'IA dans le film\"",
+          "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+          "titleFr": "Ce haut-parleur Bluetooth au look rétro de Syitren est mon nouvel accessoire de bureau préféré",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "\"If it replaces human creativity, then there's a problem.\"",
-          "summaryFr": "\"Si cela remplace la créativité humaine, alors il y a un problème.\"",
+          "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+          "summaryFr": "Le haut-parleur Bluetooth N200 de Syitren donnera à votre configuration de bureau une sensation amusante au début de l'ère Internet.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-21"
+          "id": "tech-2-2026-12-22"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Four Seasons frontman Frankie Valli dies aged 92",
-          "titleFr": "Frankie Valli, leader des Four Seasons, est décédé à l'âge de 92 ans.",
+          "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+          "titleFr": "Les démocrates s'engagent à bloquer la vente du siège de la Croix-Rouge américaine à la fondation de bibliothèque Trump",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-          "summaryFr": "Le chanteur américain est devenu célèbre dans les années 60 et 70 et était connu pour des tubes tels que Oh What a Night et Can't Take My Eyes Off You.",
+          "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+          "summaryFr": "Le prix représenterait un quart de la valeur de la propriété – mais une agence gouvernementale américaine affirme que « toutes les lois applicables » ont été respectées.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-21"
+          "id": "fd-1-2026-12-22"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-          "titleFr": "Frankie Valli : la star du fausset des Four Seasons qui a atteint le sommet",
+          "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+          "titleFr": "Un haut démocrate affirme qu’une invasion américaine de Cuba serait une « invitation au désastre »",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
-          "summaryFr": "La star de Four Seasons a également connu une carrière solo réussie avec des succès tels que Grease et My Eyes Adored You.",
+          "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
+          "summaryFr": "Une action militaire, qui, selon certains, pourrait avoir lieu prochainement, pourrait conduire à une occupation coûteuse, a déclaré à la BBC le nouveau président de la commission sénatoriale des forces armées.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-21"
+          "id": "fd-2-2026-12-22"
         }
       ]
     }
