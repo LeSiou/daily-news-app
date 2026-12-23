@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "formattedDate": "Mardi 22 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Mardi 22 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-23",
+  "formattedDate": "Mercredi 23 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Mercredi 23 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Le gouvernement britannique emprunte moins que prévu en novembre",
-    "Politique : Le bilan de l'explosion en Serbie s'élève à 20 morts alors que la Russie nie toute implication",
-    "Tech & IA : Le PDG de Microsoft accuse les laboratoires d'IA d'avoir créé une crise de cybersécurité, puis d'en tirer profit"
+    "Économie : Les propriétaires d’animaux reçoivent plus d’informations sur les coûts vétérinaires à mesure que les réformes entrent en vigueur",
+    "Politique : Trump confirme un accord pour vendre une propriété historique près de la Maison Blanche à sa fondation de bibliothèque",
+    "Tech & IA : Le pendentif AI d’un ami fait désormais des courses – pour la somme énorme de 999 $ par mois"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "UK government borrows less than expected in November",
-          "titleFr": "Le gouvernement britannique emprunte moins que prévu en novembre",
+          "title": "Pet owners given more information on vet costs as reforms kick in",
+          "titleFr": "Les propriétaires d’animaux reçoivent plus d’informations sur les coûts vétérinaires à mesure que les réformes entrent en vigueur",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-          "summaryFr": "Les données officielles montrent que le gouvernement a emprunté 8,7 milliards de livres sterling le mois dernier, tandis que la croissance économique a été révisée à la baisse.",
+          "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+          "summaryFr": "Les grands vétérinaires britanniques doivent désormais publier des listes de prix pour les traitements courants et des détails plus clairs sur les plans de soins pour animaux de compagnie",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-22"
+          "id": "eco-1-2026-12-23"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "titleFr": "Le Congrès américain adopte des restrictions à l'exportation de puces IA à la suite du scandale Nvidia",
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "titleFr": "Pourquoi les nouveaux contrôles américains sur les puces seront pratiquement impossibles à appliquer",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-          "summaryFr": "La Chine et la Commission européenne ont critiqué le projet de loi, le ministère du Commerce de Pékin ayant prévenu qu'il prendrait des contre-mesures si les États-Unis allaient de l'avant.",
+          "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+          "summaryFr": "Les experts ont averti que les failles existantes et les défis douaniers compromettraient la volonté américaine de restreindre les ventes de puces à la Chine.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-22"
+          "id": "eco-2-2026-12-23"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
-          "titleFr": "Le bilan de l'explosion en Serbie s'élève à 20 morts alors que la Russie nie toute implication",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "titleFr": "Trump confirme un accord pour vendre une propriété historique près de la Maison Blanche à sa fondation de bibliothèque",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
-          "summaryFr": "Les autorités serbes n’ont pas exclu la possibilité d’un sabotage et la Russie a nié avec véhémence un rapport américain selon lequel elle aurait été impliquée.",
+          "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+          "summaryFr": "Les critiques affirment que le prix de 25 millions de dollars ne représente qu'une fraction de la valeur du site, mais l'administration Trump affirme avoir respecté la loi.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-22"
+          "id": "pol-1-2026-12-23"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "titleFr": "Le Congrès américain adopte des restrictions à l'exportation de puces IA à la suite du scandale Nvidia",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "titleFr": "Pas de plan immédiat pour une nouvelle action militaire en Iran, déclare Trump après la réunion d'Eizenkot",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-          "summaryFr": "La Chine et la Commission européenne ont critiqué le projet de loi, le ministère du Commerce de Pékin ayant prévenu qu'il prendrait des contre-mesures si les États-Unis allaient de l'avant.",
+          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "summaryFr": "Lors de sa première rencontre avec le président américain, le nouveau Premier ministre israélien a qualifié Trump de « meilleur ami d’Israël ».",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-22"
+          "id": "pol-2-2026-12-23"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "titleFr": "Le PDG de Microsoft accuse les laboratoires d'IA d'avoir créé une crise de cybersécurité, puis d'en tirer profit",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "titleFr": "Le pendentif AI d’un ami fait désormais des courses – pour la somme énorme de 999 $ par mois",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-          "summaryFr": "Dans un essai publié dimanche sur son blog personnel, Satya Nadella a réprimandé les laboratoires d’IA, non seulement pour avoir créé cette situation, mais aussi pour avoir profité des crises qu’ils ont eux-mêmes provoquées.",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "summaryFr": "Le compagnon IA ajoute des fonctionnalités de navigation sur le Web et d'achat, alors que la startup passe à un modèle d'abonnement premium.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-22"
+          "id": "tech-1-2026-12-23"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-          "titleFr": "Ce haut-parleur Bluetooth au look rétro de Syitren est mon nouvel accessoire de bureau préféré",
+          "title": "AI agents are asking questions about their consciousness",
+          "titleFr": "Les agents de l'IA se posent des questions sur leur conscience",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-          "summaryFr": "Le haut-parleur Bluetooth N200 de Syitren donnera à votre configuration de bureau une sensation amusante au début de l'ère Internet.",
+          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+          "summaryFr": "Les agents d’IA sont en fin de compte constitués de mathématiques et n’ont pas de sentiments – mais c’est certainement troublant lorsqu’ils tentent de nous persuader du contraire.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-22"
+          "id": "tech-2-2026-12-23"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-          "titleFr": "Les démocrates s'engagent à bloquer la vente du siège de la Croix-Rouge américaine à la fondation de bibliothèque Trump",
+          "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+          "titleFr": "Clint Eastwood : L'Homme sans nom devenu un géant du cinéma américain",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-          "summaryFr": "Le prix représenterait un quart de la valeur de la propriété – mais une agence gouvernementale américaine affirme que « toutes les lois applicables » ont été respectées.",
+          "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+          "summaryFr": "Eastwood a mené la renaissance du genre western et a fait ses preuves derrière la caméra.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-22"
+          "id": "fd-1-2026-12-23"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-          "titleFr": "Un haut démocrate affirme qu’une invasion américaine de Cuba serait une « invitation au désastre »",
+          "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+          "titleFr": "\"Il était Hollywood\": le showbiz pleure Clint Eastwood après sa mort à 96 ans",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-          "summaryFr": "Une action militaire, qui, selon certains, pourrait avoir lieu prochainement, pourrait conduire à une occupation coûteuse, a déclaré à la BBC le nouveau président de la commission sénatoriale des forces armées.",
+          "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+          "summaryFr": "Arnold Schwarzenegger fait partie des stars hollywoodiennes qui rendent hommage au célèbre acteur et réalisateur.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-22"
+          "id": "fd-2-2026-12-23"
         }
       ]
     }
