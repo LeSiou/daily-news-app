@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
-  "formattedDate": "Samedi 26 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Samedi 26 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-27",
+  "formattedDate": "Dimanche 27 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Dimanche 27 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : China warns of global economic chaos over US chip law",
-    "Politique : Russia resumes strikes across Ukraine after ceasefire ends",
-    "Tech & IA : A look back at the European unicorns of 2026"
+    "Économie : La fréquentation des ventes du lendemain de Noël en baisse de 11 % sur un an",
+    "Politique : Le plus haut commandant militaire du Hezbollah tué dans une frappe aérienne israélienne",
+    "Tech & IA : Les hacks cryptographiques nord-coréens seraient alimentés par l'IA et l'ingénierie sociale"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "China warns of global economic chaos over US chip law",
-          "titleFr": "China warns of global economic chaos over US chip law",
+          "title": "Boxing Day sales footfall down 11% year on year",
+          "titleFr": "La fréquentation des ventes du lendemain de Noël en baisse de 11 % sur un an",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-          "summaryFr": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+          "summaryFr": "Les chiffres de MRI Software montrent que la fréquentation dans toutes les destinations de vente au détail au Royaume-Uni était inférieure de 11 % au niveau de l'année dernière.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-26"
+          "id": "eco-1-2026-12-27"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "titleFr": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+          "titleFr": "Conservez les étiquettes et vendez-les immédiatement : comment gagner de l'argent avec des cadeaux de Noël dont vous ne voulez plus",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-          "summaryFr": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+          "summaryFr": "Qu'il s'agisse de conserver les étiquettes intactes ou d'éviter les escrocs en ligne, les experts partagent leurs conseils.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-26"
+          "id": "eco-2-2026-12-27"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "titleFr": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "titleFr": "Le plus haut commandant militaire du Hezbollah tué dans une frappe aérienne israélienne",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-          "summaryFr": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "summaryFr": "Il s’agit de l’attaque israélienne la plus importante contre le Hezbollah depuis que Gadi Eisenkot est devenu Premier ministre au début du mois.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-26"
+          "id": "pol-1-2026-12-27"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "titleFr": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "titleFr": "Des dizaines de blessés lors d'affrontements entre manifestants pro-Netanyahu et police israélienne",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-          "summaryFr": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "summaryFr": "La police anti-émeute utilise des grenades assourdissantes alors que des centaines de manifestants franchissent les barricades sur l'autoroute principale de Tel Aviv.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-26"
+          "id": "pol-2-2026-12-27"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "A look back at the European unicorns of 2026",
-          "titleFr": "A look back at the European unicorns of 2026",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "titleFr": "Les hacks cryptographiques nord-coréens seraient alimentés par l'IA et l'ingénierie sociale",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-          "summaryFr": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "summaryFr": "Même avant qu'un piratage de 6,3 milliards de dollars n'incite Binance à suspendre les retraits pendant plusieurs jours cet automne, des pirates nord-coréens auraient compromis les ordinateurs d'au moins cinq employés de l'échange cryptographique.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-26"
+          "id": "tech-1-2026-12-27"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "titleFr": "2026 was the year AI pace-quitting became a thing",
+          "title": "It’s a tough time for influencers",
+          "titleFr": "C'est une période difficile pour les influenceurs",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-          "summaryFr": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+          "summaryFr": "Les perspectives financières de la plupart des influenceurs ont connu une forte baisse.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-26"
+          "id": "tech-2-2026-12-27"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-          "titleFr": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "titleFr": "L'ambassadeur américain déclare que le régime cubain est « fragile » alors que l'activité militaire attire l'attention",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-          "summaryFr": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "summaryFr": "Les remarques de l'ambassadeur de l'ONU, Mike Waltz, interviennent alors que les spéculations se multiplient selon lesquelles les États-Unis envisagent de prendre une action militaire contre leur voisin des Caraïbes.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-26"
+          "id": "fd-1-2026-12-27"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "titleFr": "Demand for cash jumps in Canada after cyber-attack warning",
+          "title": "US storm continues to disrupt holiday travel",
+          "titleFr": "La tempête aux États-Unis continue de perturber les voyages de vacances",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-          "summaryFr": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+          "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+          "summaryFr": "Le nord-est des États-Unis a été le plus durement touché à Noël, et les retards et annulations de vols se poursuivent jusqu'à samedi matin.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-26"
+          "id": "fd-2-2026-12-27"
         }
       ]
     }
