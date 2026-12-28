@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
-  "formattedDate": "Dimanche 27 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Dimanche 27 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-28",
+  "formattedDate": "Lundi 28 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Lundi 28 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : La fréquentation des ventes du lendemain de Noël en baisse de 11 % sur un an",
-    "Politique : Le plus haut commandant militaire du Hezbollah tué dans une frappe aérienne israélienne",
-    "Tech & IA : Les hacks cryptographiques nord-coréens seraient alimentés par l'IA et l'ingénierie sociale"
+    "Économie : « Je ne fais pas une taille 10 ! » - Vos droits de retour des cadeaux de Noël",
+    "Politique : La Première ministre déchue Sheikh Hasina s'engage à réessayer après l'échec de sa tentative de retour au Bangladesh",
+    "Tech & IA : Les 20 meilleures startups de cybersécurité, gouvernementales, juridiques et réglementaires de Disrupt Startup Battlefield"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Boxing Day sales footfall down 11% year on year",
-          "titleFr": "La fréquentation des ventes du lendemain de Noël en baisse de 11 % sur un an",
+          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+          "titleFr": "« Je ne fais pas une taille 10 ! » - Vos droits de retour des cadeaux de Noël",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-          "summaryFr": "Les chiffres de MRI Software montrent que la fréquentation dans toutes les destinations de vente au détail au Royaume-Uni était inférieure de 11 % au niveau de l'année dernière.",
+          "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+          "summaryFr": "Les consommateurs disposent de divers droits en matière de retour, d'échange ou de remboursement, mais les magasins font souvent un effort supplémentaire à cette période de l'année.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-27"
+          "id": "eco-1-2026-12-28"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-          "titleFr": "Conservez les étiquettes et vendez-les immédiatement : comment gagner de l'argent avec des cadeaux de Noël dont vous ne voulez plus",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "titleFr": "Trump dit qu'il ne signera pas le projet de loi qui impose des limites strictes aux exportations de puces IA",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-          "summaryFr": "Qu'il s'agisse de conserver les étiquettes intactes ou d'éviter les escrocs en ligne, les experts partagent leurs conseils.",
+          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "summaryFr": "Donald Trump a déclaré que le projet de loi nuirait aux relations entre les États-Unis et la Chine, mais qu’il permettrait quand même qu’il avance sans sa signature.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-27"
+          "id": "eco-2-2026-12-28"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Hezbollah's top military commander killed in Israeli air strike",
-          "titleFr": "Le plus haut commandant militaire du Hezbollah tué dans une frappe aérienne israélienne",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "titleFr": "La Première ministre déchue Sheikh Hasina s'engage à réessayer après l'échec de sa tentative de retour au Bangladesh",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "summaryFr": "Il s’agit de l’attaque israélienne la plus importante contre le Hezbollah depuis que Gadi Eisenkot est devenu Premier ministre au début du mois.",
+          "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+          "summaryFr": "Bien qu'elle risque la peine de mort, la dirigeante de 79 ans a déclaré qu'elle souhaitait revenir d'exil.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-27"
+          "id": "pol-1-2026-12-28"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "titleFr": "Des dizaines de blessés lors d'affrontements entre manifestants pro-Netanyahu et police israélienne",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "titleFr": "Trump dit qu'il ne signera pas le projet de loi qui impose des limites strictes aux exportations de puces IA",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-          "summaryFr": "La police anti-émeute utilise des grenades assourdissantes alors que des centaines de manifestants franchissent les barricades sur l'autoroute principale de Tel Aviv.",
+          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "summaryFr": "Donald Trump a déclaré que le projet de loi nuirait aux relations entre les États-Unis et la Chine, mais qu’il permettrait quand même qu’il avance sans sa signature.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-27"
+          "id": "pol-2-2026-12-28"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "titleFr": "Les hacks cryptographiques nord-coréens seraient alimentés par l'IA et l'ingénierie sociale",
+          "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+          "titleFr": "Les 20 meilleures startups de cybersécurité, gouvernementales, juridiques et réglementaires de Disrupt Startup Battlefield",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-          "summaryFr": "Même avant qu'un piratage de 6,3 milliards de dollars n'incite Binance à suspendre les retraits pendant plusieurs jours cet automne, des pirates nord-coréens auraient compromis les ordinateurs d'au moins cinq employés de l'échange cryptographique.",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "summaryFr": "Chaque année, le concours de pitch Startup Battlefield de TechCrunch attire des milliers de candidats. Voici la liste complète des startups sélectionnées pour la cybersécurité, les aspects juridiques et réglementaires de Battlefield 200, ainsi qu'une note sur ce qui les rend spéciaux.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-27"
+          "id": "tech-1-2026-12-28"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "It’s a tough time for influencers",
-          "titleFr": "C'est une période difficile pour les influenceurs",
+          "title": "Energy storage had a big 2026. Its future looks even brighter.",
+          "titleFr": "Le stockage d’énergie a connu une grande année 2026. Son avenir s’annonce encore plus prometteur.",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-          "summaryFr": "Les perspectives financières de la plupart des influenceurs ont connu une forte baisse.",
+          "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+          "summaryFr": "Les batteries lithium-ion ont réécrit les règles du réseau, mais une nouvelle génération de technologies de stockage d’énergie pourrait pousser les changements encore plus loin.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-27"
+          "id": "tech-2-2026-12-28"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "titleFr": "L'ambassadeur américain déclare que le régime cubain est « fragile » alors que l'activité militaire attire l'attention",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "titleFr": "Trump dit qu'il ne signera pas le projet de loi qui impose des limites strictes aux exportations de puces IA",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-          "summaryFr": "Les remarques de l'ambassadeur de l'ONU, Mike Waltz, interviennent alors que les spéculations se multiplient selon lesquelles les États-Unis envisagent de prendre une action militaire contre leur voisin des Caraïbes.",
+          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "summaryFr": "Donald Trump a déclaré que le projet de loi nuirait aux relations entre les États-Unis et la Chine, mais qu’il permettrait quand même qu’il avance sans sa signature.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-27"
+          "id": "fd-1-2026-12-28"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "US storm continues to disrupt holiday travel",
-          "titleFr": "La tempête aux États-Unis continue de perturber les voyages de vacances",
+          "title": "Trump says he plans to ban US cash transfers to Somalia",
+          "titleFr": "Trump dit qu'il envisage d'interdire les transferts d'argent américains vers la Somalie",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-          "summaryFr": "Le nord-est des États-Unis a été le plus durement touché à Noël, et les retards et annulations de vols se poursuivent jusqu'à samedi matin.",
+          "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+          "summaryFr": "Le président américain a annoncé qu'il signerait un décret interdisant les envois de fonds américains vers la Somalie, qui reçoit environ 2 milliards de dollars par an de fonds étrangers de la part de sa diaspora.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-27"
+          "id": "fd-2-2026-12-28"
         }
       ]
     }
