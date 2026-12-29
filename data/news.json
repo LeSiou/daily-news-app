@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "formattedDate": "Lundi 28 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Lundi 28 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-29",
+  "formattedDate": "Mardi 29 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Mardi 29 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : « Je ne fais pas une taille 10 ! » - Vos droits de retour des cadeaux de Noël",
-    "Politique : La Première ministre déchue Sheikh Hasina s'engage à réessayer après l'échec de sa tentative de retour au Bangladesh",
-    "Tech & IA : Les 20 meilleures startups de cybersécurité, gouvernementales, juridiques et réglementaires de Disrupt Startup Battlefield"
+    "Économie : Le détaillant discount Poundstretcher au bord de l'administration",
+    "Politique : Les démocrates soutiennent une mesure relative aux pouvoirs de guerre après les frappes de Trump contre Cuba",
+    "Tech & IA : Le cadeau de l’IA aux travailleurs en 2027 pourrait consister en davantage de failles de sécurité à corriger"
   ],
   "categories": [
     {
@@ -14,6 +14,20 @@
       "icon": "trending-up",
       "color": "emerald",
       "items": [
+        {
+          "isInternational": true,
+          "language": "en",
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "titleFr": "Le détaillant discount Poundstretcher au bord de l'administration",
+          "source": "BBC Business",
+          "time": "08h00",
+          "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+          "summaryFr": "L'entreprise dispose désormais de 10 jours ouvrables de répit face à ses créanciers alors que les efforts se poursuivent pour trouver un nouveau propriétaire.",
+          "impact": "Global market & political signal via BBC Business",
+          "impactFr": "Signal international majeur via BBC Business",
+          "badge": "Économie",
+          "id": "eco-1-2026-12-29"
+        },
         {
           "isInternational": true,
           "language": "en",
@@ -26,21 +40,7 @@
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-28"
-        },
-        {
-          "isInternational": true,
-          "language": "en",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "titleFr": "Trump dit qu'il ne signera pas le projet de loi qui impose des limites strictes aux exportations de puces IA",
-          "source": "BBC Business",
-          "time": "08h00",
-          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "summaryFr": "Donald Trump a déclaré que le projet de loi nuirait aux relations entre les États-Unis et la Chine, mais qu’il permettrait quand même qu’il avance sans sa signature.",
-          "impact": "Global market & political signal via BBC Business",
-          "impactFr": "Signal international majeur via BBC Business",
-          "badge": "Économie",
-          "id": "eco-2-2026-12-28"
+          "id": "eco-2-2026-12-29"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "titleFr": "La Première ministre déchue Sheikh Hasina s'engage à réessayer après l'échec de sa tentative de retour au Bangladesh",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "titleFr": "Les démocrates soutiennent une mesure relative aux pouvoirs de guerre après les frappes de Trump contre Cuba",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-          "summaryFr": "Bien qu'elle risque la peine de mort, la dirigeante de 79 ans a déclaré qu'elle souhaitait revenir d'exil.",
+          "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+          "summaryFr": "Les principaux démocrates se disent insatisfaits de la justification des frappes par l'administration Trump et ont menacé de réduire le financement militaire.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-28"
+          "id": "pol-1-2026-12-29"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "titleFr": "Trump dit qu'il ne signera pas le projet de loi qui impose des limites strictes aux exportations de puces IA",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "titleFr": "Le retour déjoué d'Hasina met à l'épreuve le pari de l'Inde sur le Bangladesh",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "summaryFr": "Donald Trump a déclaré que le projet de loi nuirait aux relations entre les États-Unis et la Chine, mais qu’il permettrait quand même qu’il avance sans sa signature.",
+          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "summaryFr": "L’échec du retour d’Hasina révèle le pari risqué de l’Inde sur la Ligue Awami et met à rude épreuve les liens avec Dacca.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-28"
+          "id": "pol-2-2026-12-29"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-          "titleFr": "Les 20 meilleures startups de cybersécurité, gouvernementales, juridiques et réglementaires de Disrupt Startup Battlefield",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "titleFr": "Le cadeau de l’IA aux travailleurs en 2027 pourrait consister en davantage de failles de sécurité à corriger",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-          "summaryFr": "Chaque année, le concours de pitch Startup Battlefield de TechCrunch attire des milliers de candidats. Voici la liste complète des startups sélectionnées pour la cybersécurité, les aspects juridiques et réglementaires de Battlefield 200, ainsi qu'une note sur ce qui les rend spéciaux.",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "summaryFr": "L'IA n'a pas encore provoqué une apocalypse sur l'emploi, mais elle met à rude épreuve les jeunes programmeurs tout en créant des travaux de construction et, potentiellement, en augmentant la demande de personnes pour se défendre contre les cybermenaces.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-28"
+          "id": "tech-1-2026-12-29"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Energy storage had a big 2026. Its future looks even brighter.",
-          "titleFr": "Le stockage d’énergie a connu une grande année 2026. Son avenir s’annonce encore plus prometteur.",
+          "title": "Can a word-guessing game keep AI under control?",
+          "titleFr": "Un jeu de devinettes de mots peut-il garder l’IA sous contrôle ?",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
-          "summaryFr": "Les batteries lithium-ion ont réécrit les règles du réseau, mais une nouvelle génération de technologies de stockage d’énergie pourrait pousser les changements encore plus loin.",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "summaryFr": "Perplexity offre un moyen de mesurer avec précision les capacités des modèles d'IA frontaliers, mais ce n'est pas aussi simple qu'il y paraît.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-28"
+          "id": "tech-2-2026-12-29"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "titleFr": "Trump dit qu'il ne signera pas le projet de loi qui impose des limites strictes aux exportations de puces IA",
+          "title": "Watch: People elated and dancing in Miami's Little Havana",
+          "titleFr": "Regarder : Les gens ravis et dansant dans Little Havana à Miami",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "summaryFr": "Donald Trump a déclaré que le projet de loi nuirait aux relations entre les États-Unis et la Chine, mais qu’il permettrait quand même qu’il avance sans sa signature.",
+          "summary": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba.",
+          "summaryFr": "La correspondante de la BBC, Samira Hussain, a fait un reportage depuis Little Havana, à Miami, alors que les gens célébraient les frappes américaines sur Cuba.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-28"
+          "id": "fd-1-2026-12-29"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump says he plans to ban US cash transfers to Somalia",
-          "titleFr": "Trump dit qu'il envisage d'interdire les transferts d'argent américains vers la Somalie",
+          "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+          "titleFr": "Trump a choisi une frappe limitée contre Cuba, mais la suite n'est pas claire",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-          "summaryFr": "Le président américain a annoncé qu'il signerait un décret interdisant les envois de fonds américains vers la Somalie, qui reçoit environ 2 milliards de dollars par an de fonds étrangers de la part de sa diaspora.",
+          "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+          "summaryFr": "Les motivations du président américain pour cette attaque seront mises à l'épreuve dans les semaines à venir, écrit le correspondant à Washington, Daniel Bush.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-28"
+          "id": "fd-2-2026-12-29"
         }
       ]
     }
