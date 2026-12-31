@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "formattedDate": "Mercredi 30 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Mercredi 30 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2026-12-31",
+  "formattedDate": "Jeudi 31 Décembre 2026",
+  "summary": "Le bulletin international en anglais du Jeudi 31 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Les actions du propriétaire de Gucci chutent après que son patron a déclaré qu'ils « traitaient » les gros dépensiers « comme des vaches »",
-    "Politique : Trump affirme que les États-Unis discutent « quotidiennement » avec Cuba après les frappes",
-    "Tech & IA : Meta a vendu une histoire ensoleillée sur l'IA, mais en privé, son directeur de l'IA a brossé un tableau différent."
+    "Économie : De Gucci à Lululemon : comment une erreur de patron peut nuire à une entreprise",
+    "Politique : Au moins 31 morts et des dizaines de disparus après qu'une avalanche ait enseveli un village du Cachemire",
+    "Tech & IA : Kalshi est-il empilé contre le petit bonhomme ?"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-          "titleFr": "Les actions du propriétaire de Gucci chutent après que son patron a déclaré qu'ils « traitaient » les gros dépensiers « comme des vaches »",
+          "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+          "titleFr": "De Gucci à Lululemon : comment une erreur de patron peut nuire à une entreprise",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-          "summaryFr": "Kering a déclaré aux médias que ces commentaires \"ne reflètent ni le fond ni l'esprit de la discussion\".",
+          "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+          "summaryFr": "Les remarques malavisées des dirigeants d’entreprises peuvent provoquer des réactions négatives qui mettent du temps à se défaire.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-30"
+          "id": "eco-1-2026-12-31"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "titleFr": "Google affirme qu'un code d'IA de pointe a été volé lors d'un piratage de Noël",
+          "title": "Household energy bills forecast to fall in spring - but by just 1%",
+          "titleFr": "Les factures d’énergie des ménages devraient baisser au printemps – mais de seulement 1 %",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-          "summaryFr": "Cette violation s’ajoute à une vague de cyberattaques liées à l’essor de nouveaux systèmes d’IA avancés.",
+          "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+          "summaryFr": "Les coûts resteront élevés après une forte hausse en janvier, prédit le cabinet de conseil en énergie Cornwall Insight.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-30"
+          "id": "eco-2-2026-12-31"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-          "titleFr": "Trump affirme que les États-Unis discutent « quotidiennement » avec Cuba après les frappes",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "titleFr": "Au moins 31 morts et des dizaines de disparus après qu'une avalanche ait enseveli un village du Cachemire",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-          "summaryFr": "L'attaque a suscité des critiques internationales, le chef de l'ONU, Guterres, affirmant qu'il s'agissait d'une « violation du droit international ».",
+          "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+          "summaryFr": "Les opérations de recherche et de sauvetage se poursuivent après qu'une avalanche massive a frappé une vallée isolée du Cachemire.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-30"
+          "id": "pol-1-2026-12-31"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-          "titleFr": "Les Cubains font part de leur anxiété et de leurs craintes face aux conséquences possibles des frappes américaines",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "titleFr": "L'Iran prévient qu'il est « verrouillé et chargé », alors que Trump envisagerait des frappes américaines majeures",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-          "summaryFr": "La frappe américaine contre un chantier naval de La Havane a laissé les Cubains dans l’incertitude quant à la suite des événements.",
+          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+          "summaryFr": "Les prix du pétrole ont bondi de plus de 6% suite aux informations selon lesquelles le président américain aurait discuté de la reprise des opérations de combat majeures lors d'une réunion mercredi.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-30"
+          "id": "pol-2-2026-12-31"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-          "titleFr": "Meta a vendu une histoire ensoleillée sur l'IA, mais en privé, son directeur de l'IA a brossé un tableau différent.",
+          "title": "Is Kalshi stacked against the little guy?",
+          "titleFr": "Kalshi est-il empilé contre le petit bonhomme ?",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-          "summaryFr": "Si vous pensez que quelque chose est plus privé, demandez à Alexandr Wang comment se passe sa journée.",
+          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+          "summaryFr": "Kalshi affirme que tout le monde est équitablement traité, mais une enquête du Wall Street Journal suggère que certains joueurs ont un gros avantage.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-30"
+          "id": "tech-1-2026-12-31"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-          "titleFr": "On a creusé, on a harcelé, on a publié : nos scoops préférés de 2026",
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "titleFr": "Les pires piratages, violations et cyberattaques de 2026",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-          "summaryFr": "Vous trouverez ci-dessous une liste de certains de nos favoris couvrant la cybersécurité et la défense, l’IA, les véhicules électriques et autonomes, le capital-risque et la technologie climatique.",
+          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+          "summaryFr": "De la violation massive des données DOGE et la compromission des infrastructures critiques au piratage des agences fédérales, voici les incidents de sécurité et violations de données les plus dommageables de 2026.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-30"
+          "id": "tech-2-2026-12-31"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-          "titleFr": "Trump affirme que les États-Unis discutent « quotidiennement » avec Cuba après les frappes",
+          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "titleFr": "Analyse : Vance et Rubio naviguent sur la corde raide des élections de 2028 après l'attaque de Cuba",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-          "summaryFr": "L'attaque a suscité des critiques internationales, le chef de l'ONU, Guterres, affirmant qu'il s'agissait d'une « violation du droit international ».",
+          "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+          "summaryFr": "Les deux candidats potentiels à la présidentielle doivent trouver un équilibre entre les ambitions de Trump en matière d’héritage et une base républicaine frustrée.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-30"
+          "id": "fd-1-2026-12-31"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-          "titleFr": "Cuba devrait avoir « la démocratie à tout prix », déclare la fille exilée de Fidel Castro à la BBC",
+          "title": "Watch: On the ground in Cuba after US strikes",
+          "titleFr": "À voir : Sur le terrain à Cuba après les frappes américaines",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-          "summaryFr": "Alina Fernández, qui vit aux États-Unis, espère qu'une action militaire contre Cuba contribuera à apporter un changement politique dans son pays.",
+          "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+          "summaryFr": "Will Grant, de la BBC, a atterri sur l'île quelques jours seulement après que les États-Unis ont attaqué un entrepôt dans le port de La Havane, affirmant qu'il s'agissait d'une installation de « drone d'attaque ».",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-30"
+          "id": "fd-2-2026-12-31"
         }
       ]
     }
