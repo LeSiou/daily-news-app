@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "formattedDate": "Jeudi 31 Décembre 2026",
-  "summary": "Le bulletin international en anglais du Jeudi 31 Décembre 2026 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2027-01-01",
+  "formattedDate": "Vendredi 1 Janvier 2027",
+  "summary": "Le bulletin international en anglais du Vendredi 1 Janvier 2027 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : De Gucci à Lululemon : comment une erreur de patron peut nuire à une entreprise",
-    "Politique : Au moins 31 morts et des dizaines de disparus après qu'une avalanche ait enseveli un village du Cachemire",
-    "Tech & IA : Kalshi est-il empilé contre le petit bonhomme ?"
+    "Économie : Energy bills rise for millions as price cap jumps by 26%",
+    "Politique : Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "Tech & IA : The government squeezes in one more startup stake before 2027"
   ],
   "categories": [
     {
@@ -17,30 +17,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-          "titleFr": "De Gucci à Lululemon : comment une erreur de patron peut nuire à une entreprise",
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "titleFr": "Energy bills rise for millions as price cap jumps by 26%",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-          "summaryFr": "Les remarques malavisées des dirigeants d’entreprises peuvent provoquer des réactions négatives qui mettent du temps à se défaire.",
+          "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+          "summaryFr": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2026-12-31"
+          "id": "eco-1-2027-01-01"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Household energy bills forecast to fall in spring - but by just 1%",
-          "titleFr": "Les factures d’énergie des ménages devraient baisser au printemps – mais de seulement 1 %",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "titleFr": "Trump raises US auto tariffs on Canada in trade war escalation",
           "source": "BBC Business",
           "time": "08h00",
-          "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-          "summaryFr": "Les coûts resteront élevés après une forte hausse en janvier, prédit le cabinet de conseil en énergie Cornwall Insight.",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "summaryFr": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2026-12-31"
+          "id": "eco-2-2027-01-01"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "titleFr": "Au moins 31 morts et des dizaines de disparus après qu'une avalanche ait enseveli un village du Cachemire",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "titleFr": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-          "summaryFr": "Les opérations de recherche et de sauvetage se poursuivent après qu'une avalanche massive a frappé une vallée isolée du Cachemire.",
+          "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+          "summaryFr": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2026-12-31"
+          "id": "pol-1-2027-01-01"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "titleFr": "L'Iran prévient qu'il est « verrouillé et chargé », alors que Trump envisagerait des frappes américaines majeures",
+          "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+          "titleFr": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-          "summaryFr": "Les prix du pétrole ont bondi de plus de 6% suite aux informations selon lesquelles le président américain aurait discuté de la reprise des opérations de combat majeures lors d'une réunion mercredi.",
+          "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "summaryFr": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2026-12-31"
+          "id": "pol-2-2027-01-01"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Is Kalshi stacked against the little guy?",
-          "titleFr": "Kalshi est-il empilé contre le petit bonhomme ?",
+          "title": "The government squeezes in one more startup stake before 2027",
+          "titleFr": "The government squeezes in one more startup stake before 2027",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-          "summaryFr": "Kalshi affirme que tout le monde est équitablement traité, mais une enquête du Wall Street Journal suggère que certains joueurs ont un gros avantage.",
+          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+          "summaryFr": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2026-12-31"
+          "id": "tech-1-2027-01-01"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "The worst hacks, breaches, and cyberattacks of 2026",
-          "titleFr": "Les pires piratages, violations et cyberattaques de 2026",
+          "title": "AI is coming up with math that even experts find strange",
+          "titleFr": "AI is coming up with math that even experts find strange",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-          "summaryFr": "De la violation massive des données DOGE et la compromission des infrastructures critiques au piratage des agences fédérales, voici les incidents de sécurité et violations de données les plus dommageables de 2026.",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "summaryFr": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2026-12-31"
+          "id": "tech-2-2027-01-01"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-          "titleFr": "Analyse : Vance et Rubio naviguent sur la corde raide des élections de 2028 après l'attaque de Cuba",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "titleFr": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-          "summaryFr": "Les deux candidats potentiels à la présidentielle doivent trouver un équilibre entre les ambitions de Trump en matière d’héritage et une base républicaine frustrée.",
+          "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+          "summaryFr": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2026-12-31"
+          "id": "fd-1-2027-01-01"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Watch: On the ground in Cuba after US strikes",
-          "titleFr": "À voir : Sur le terrain à Cuba après les frappes américaines",
+          "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+          "titleFr": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-          "summaryFr": "Will Grant, de la BBC, a atterri sur l'île quelques jours seulement après que les États-Unis ont attaqué un entrepôt dans le port de La Havane, affirmant qu'il s'agissait d'une installation de « drone d'attaque ».",
+          "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+          "summaryFr": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2026-12-31"
+          "id": "fd-2-2027-01-01"
         }
       ]
     }
