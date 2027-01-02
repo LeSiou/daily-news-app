@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "formattedDate": "Vendredi 1 Janvier 2027",
-  "summary": "Le bulletin international en anglais du Vendredi 1 Janvier 2027 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
+  "date": "2027-01-02",
+  "formattedDate": "Samedi 2 Janvier 2027",
+  "summary": "Le bulletin international en anglais du Samedi 2 Janvier 2027 regroupe 100% d'actualités mondiales (BBC News, TechCrunch) avec option de traduction immédiate en français.",
   "keyTakeaways": [
-    "Économie : Energy bills rise for millions as price cap jumps by 26%",
-    "Politique : Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-    "Tech & IA : The government squeezes in one more startup stake before 2027"
+    "Économie : Les factures d’énergie augmentent de plusieurs millions alors que le plafond des prix augmente de 26 %",
+    "Politique : Ce que nous savons des dernières frappes américaines et israéliennes contre l’Iran",
+    "Tech & IA : Comment reprendre le contrôle de votre flux si vous vous en tenez aux réseaux sociaux"
   ],
   "categories": [
     {
@@ -18,29 +18,29 @@
           "isInternational": true,
           "language": "en",
           "title": "Energy bills rise for millions as price cap jumps by 26%",
-          "titleFr": "Energy bills rise for millions as price cap jumps by 26%",
+          "titleFr": "Les factures d’énergie augmentent de plusieurs millions alors que le plafond des prix augmente de 26 %",
           "source": "BBC Business",
           "time": "08h00",
           "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
-          "summaryFr": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+          "summaryFr": "Les coûts du gaz et de l'électricité augmentent à mesure que le temps se refroidit, mais 20 millions de foyers recevront un paiement de 100 £.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-1-2027-01-01"
+          "id": "eco-1-2027-01-02"
         },
         {
           "isInternational": true,
           "language": "en",
           "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "titleFr": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "titleFr": "Trump augmente les tarifs douaniers américains sur le Canada dans le cadre d'une escalade de la guerre commerciale",
           "source": "BBC Business",
           "time": "08h00",
           "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-          "summaryFr": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "summaryFr": "Les experts affirment que ces taxes pourraient perturber le secteur automobile nord-américain, le deuxième au monde derrière la Chine.",
           "impact": "Global market & political signal via BBC Business",
           "impactFr": "Signal international majeur via BBC Business",
           "badge": "Économie",
-          "id": "eco-2-2027-01-01"
+          "id": "eco-2-2027-01-02"
         }
       ]
     },
@@ -53,30 +53,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "titleFr": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "titleFr": "Ce que nous savons des dernières frappes américaines et israéliennes contre l’Iran",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-          "summaryFr": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+          "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "summaryFr": "Les États-Unis affirment avoir largué la « Mère de toutes les bombes » sur l’Iran, considérée comme leur munition non nucléaire la plus puissante.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-1-2027-01-01"
+          "id": "pol-1-2027-01-02"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-          "titleFr": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "titleFr": "Analyse : Trump relance la guerre en Iran et se prépare au combat avec le Congrès",
           "source": "BBC World News",
           "time": "08h00",
-          "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-          "summaryFr": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+          "summaryFr": "Le président a lancé des actions militaires majeures à Cuba et en Iran quelques jours seulement avant que les démocrates ne prennent le contrôle du Congrès, écrit Anthony Zurcher.",
           "impact": "Global market & political signal via BBC World News",
           "impactFr": "Signal international majeur via BBC World News",
           "badge": "Politique",
-          "id": "pol-2-2027-01-01"
+          "id": "pol-2-2027-01-02"
         }
       ]
     },
@@ -89,30 +89,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "The government squeezes in one more startup stake before 2027",
-          "titleFr": "The government squeezes in one more startup stake before 2027",
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "titleFr": "Comment reprendre le contrôle de votre flux si vous vous en tenez aux réseaux sociaux",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
-          "summaryFr": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+          "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "summaryFr": "Quitter les réseaux sociaux est plus facile à dire qu'à faire. Mais si vous en avez assez de vos flux et n'êtes pas prêt à abandonner complètement les médias sociaux, vous pouvez prendre des mesures pour récupérer votre flux et le faire fonctionner à nouveau pour vous.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-1-2027-01-01"
+          "id": "tech-1-2027-01-02"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "AI is coming up with math that even experts find strange",
-          "titleFr": "AI is coming up with math that even experts find strange",
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "titleFr": "Les SPAC sont de retour et les fabricants de robots font la queue pour les utiliser",
           "source": "TechCrunch",
           "time": "08h00",
-          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-          "summaryFr": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "summaryFr": "Les fusions avec des sociétés d’acquisition ad hoc constituaient une voie privilégiée vers les marchés publics en 2026.",
           "impact": "Global market & political signal via TechCrunch",
           "impactFr": "Signal international majeur via TechCrunch",
           "badge": "Global Tech",
-          "id": "tech-2-2027-01-01"
+          "id": "tech-2-2027-01-02"
         }
       ]
     },
@@ -125,30 +125,30 @@
         {
           "isInternational": true,
           "language": "en",
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "titleFr": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "titleFr": "Analyse : Trump relance la guerre en Iran et se prépare au combat avec le Congrès",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-          "summaryFr": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+          "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+          "summaryFr": "Le président a lancé des actions militaires majeures à Cuba et en Iran quelques jours seulement avant que les démocrates ne prennent le contrôle du Congrès, écrit Anthony Zurcher.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-1-2027-01-01"
+          "id": "fd-1-2027-01-02"
         },
         {
           "isInternational": true,
           "language": "en",
-          "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-          "titleFr": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "titleFr": "Ce que nous savons des dernières frappes américaines et israéliennes contre l’Iran",
           "source": "BBC International",
           "time": "08h00",
-          "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
-          "summaryFr": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+          "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "summaryFr": "Les États-Unis affirment avoir largué la « Mère de toutes les bombes » sur l’Iran, considérée comme leur munition non nucléaire la plus puissante.",
           "impact": "Global market & political signal via BBC International",
           "impactFr": "Signal international majeur via BBC International",
           "badge": "Société",
-          "id": "fd-2-2027-01-01"
+          "id": "fd-2-2027-01-02"
         }
       ]
     }
